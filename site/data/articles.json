@@ -29,7 +29,7 @@
       "altermagnetism"
     ],
     "relevance": 95,
-    "score": 92.6,
+    "score": 92.5,
     "journal_priority": true,
     "reason": "altermagnetism；重点关注期刊",
     "arxiv_id": "",
@@ -53,7 +53,7 @@
     "image_source": "https://arxiv.org/html/2509.07087",
     "arxiv_id": "2509.07087",
     "relevance": 95,
-    "score": 92.6,
+    "score": 92.5,
     "journal_priority": true,
     "reason": "altermagnetism；重点关注期刊"
   },
@@ -74,7 +74,7 @@
     "image_label": "出版商文章预览",
     "image_source": "https://doi.org/10.1038/s41586-026-11172-5",
     "relevance": 95,
-    "score": 91.7,
+    "score": 91.6,
     "journal_priority": true,
     "reason": "自旋存储；重点关注期刊"
   },
@@ -94,7 +94,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 91.5,
+    "score": 91.4,
     "journal_priority": true,
     "reason": "自旋存储；重点关注期刊"
   },
@@ -115,7 +115,7 @@
     "image_label": "出版商文章预览",
     "image_source": "https://doi.org/10.1038/s41565-026-02290-2",
     "relevance": 95,
-    "score": 90.8,
+    "score": 90.7,
     "journal_priority": true,
     "reason": "自旋存储；重点关注期刊"
   },
@@ -138,7 +138,7 @@
     "image_checked": "2026-11-11",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 90.8,
+    "score": 90.7,
     "journal_priority": true,
     "reason": "altermagnetism；重点关注期刊"
   },
@@ -158,7 +158,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 88.4,
+    "score": 88.3,
     "journal_priority": true,
     "reason": "Kagome 反铁磁；重点关注期刊"
   },
@@ -178,7 +178,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 87.7,
+    "score": 87.6,
     "journal_priority": true,
     "reason": "altermagnetism；重点关注期刊"
   },
@@ -199,7 +199,7 @@
     "image_label": "出版商文章预览",
     "image_source": "https://doi.org/10.1038/s41928-026-01699-w",
     "relevance": 95,
-    "score": 86.9,
+    "score": 86.8,
     "journal_priority": true,
     "reason": "自旋存储；重点关注期刊"
   },
@@ -284,6 +284,26 @@
     "image_checked": "2026-12-03"
   },
   {
+    "id": "10.35848/1347-4065/aec705",
+    "doi": "10.35848/1347-4065/aec705",
+    "title": "Spin–orbit torque-induced magnetization switching in off-angle sputtered\n                    <i>β</i>\n                    -W/CoFeB/MgO layers with perpendicular magnetization",
+    "summary": "Tungsten in the\n                     β \n                    -phase (\n                     β \n                    -W) is a nonmagnetic heavy metal with a large spin Hall angle (SHA); however, conventional normal sputtering (NM) methods transform it into the\n                     α \n                    -phase when deposited as thick films. We fabricated W/CoFeB/MgO stacks using the off-angle sputtering (OF) method that maintains the\n                     β \n                    -phase even at a thick film, and compared their switching current density (\n                     J \n                     C \n                    ) evaluated using the spin–orbit torque (SOT) with NM samples. Anomalous Hall effect measurements revealed that the coercivity of NM samples depended on W thickness (\n                     t \n                     W \n                    ), peaking at\n                     t \n                     W \n                    = 5 nm, whereas OF samples showed a weaker thickness dependence. The estimation of\n                     J \n                     C \n                    using SOT revealed that OF samples exhibited lower\n                     J \n                     C \n                    than NM samples, likely due to the predominance of the high-SHA\n                     β \n                    -W phase within the OF-fabricated W layer. These results suggest that fabricating thick\n                     β \n                    -W layers by the OF method can enhance the design flexibility of SOT devices.",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.35848/1347-4065/aec705",
+    "journal": "Japanese Journal of Applied Physics",
+    "source": "Japanese Journal of Applied Physics",
+    "tags": [
+      "自旋存储"
+    ],
+    "authors": [],
+    "image_checked": "2026-11-29",
+    "arxiv_id": "",
+    "relevance": 95,
+    "score": 85.5,
+    "journal_priority": false,
+    "reason": "自旋存储；期刊论文"
+  },
+  {
     "id": "10.1103/wzlq-x16q",
     "doi": "10.1103/wzlq-x16q",
     "title": "Composition-controlled magnetoelastic instability and transport evolution in the kagome antiferromagnet Mn\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msub>\n                        <mml:mi/>\n                        <mml:mrow>\n                          <mml:mn>3</mml:mn>\n                          <mml:mo>−</mml:mo>\n                          <mml:mi>x</mml:mi>\n                        </mml:mrow>\n                      </mml:msub>\n                    </mml:math>\n                    Ga",
@@ -296,12 +316,12 @@
       "Kagome 反铁磁"
     ],
     "authors": [],
-    "relevance": 95,
-    "score": 85.4,
-    "journal_priority": false,
-    "reason": "Kagome 反铁磁；期刊论文",
+    "image_checked": "2026-12-03",
     "arxiv_id": "",
-    "image_checked": "2026-12-03"
+    "relevance": 95,
+    "score": 85.3,
+    "journal_priority": false,
+    "reason": "Kagome 反铁磁；期刊论文"
   },
   {
     "id": "10.1103/mhg9-p7xd",
@@ -316,12 +336,12 @@
       "Kagome 反铁磁"
     ],
     "authors": [],
-    "relevance": 95,
-    "score": 85.4,
-    "journal_priority": false,
-    "reason": "Kagome 反铁磁；期刊论文",
+    "image_checked": "2026-12-03",
     "arxiv_id": "",
-    "image_checked": "2026-12-03"
+    "relevance": 95,
+    "score": 85.3,
+    "journal_priority": false,
+    "reason": "Kagome 反铁磁；期刊论文"
   },
   {
     "id": "10.1016/j.mtquan.2026.100077",
@@ -341,7 +361,7 @@
     "image_source": "https://arxiv.org/html/2607.03086",
     "arxiv_id": "2607.03086",
     "relevance": 95,
-    "score": 85.3,
+    "score": 85.2,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -361,7 +381,7 @@
     "image_checked": "2026-12-01",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 85.2,
+    "score": 85.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -381,7 +401,7 @@
     "image_checked": "2026-12-01",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 85.2,
+    "score": 85.1,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -401,29 +421,9 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 84.6,
+    "score": 84.5,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文"
-  },
-  {
-    "id": "10.35848/1347-4065/aec705",
-    "doi": "10.35848/1347-4065/aec705",
-    "title": "Spin-orbit torque-induced magnetization switching in off-angle sputtered β-W/CoFeB/MgO layers with perpendicular magnetization",
-    "summary": "Abstract \n                   \n                    Tungsten in the β-phase (β-W) is a nonmagnetic heavy metal with a large spin Hall angle (SHA); however, conventional normal sputtering (NM) methods transform it into the α-phase when deposited as thick films. We fabricated W/CoFeB/MgO stacks using the off-angle sputtering (OF) method that maintains the β-phase even at a thick film, and compared their switching current density (\n                     J \n                     C \n                    ) evaluated using the spin-orbit torque (SOT) with NM samples.  Anomalous Hall effect measurements revealed that the coercivity of NM samples depended on W thickness (\n                     t \n                     W \n                    ), peaking at\n                     t \n                     W \n                    = 5 nm, whereas OF samples showed a weaker thickness dependence. The estimation of\n                     J \n                     C \n                    using SOT revealed that OF samples exhibited lower JC than NM samples, likely due to the predominance of the high-SHA β-W phase within the OF-fabricated W layer. These results suggest that fabricating thick β-W layers by the OF method can enhance the design flexibility of SOT devices.",
-    "date": "2026-11-25",
-    "url": "https://doi.org/10.35848/1347-4065/aec705",
-    "journal": "Japanese Journal of Applied Physics",
-    "source": "Japanese Journal of Applied Physics",
-    "tags": [
-      "自旋存储"
-    ],
-    "authors": [],
-    "image_checked": "2026-11-29",
-    "arxiv_id": "",
-    "relevance": 95,
-    "score": 84.6,
-    "journal_priority": false,
-    "reason": "自旋存储；期刊论文"
   },
   {
     "id": "10.1080/14686996.2026.2744549",
@@ -441,7 +441,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 84.4,
+    "score": 84.3,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -463,7 +463,7 @@
     "image_source": "https://arxiv.org/html/2605.19659",
     "arxiv_id": "2605.19659",
     "relevance": 95,
-    "score": 84.1,
+    "score": 83.9,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文"
   },
@@ -485,7 +485,7 @@
     "image_source": "https://arxiv.org/html/2607.07220",
     "arxiv_id": "2607.07220",
     "relevance": 95,
-    "score": 83.2,
+    "score": 83.1,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -505,7 +505,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 82.8,
+    "score": 82.7,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文"
   },
@@ -525,7 +525,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 82.1,
+    "score": 81.9,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -546,7 +546,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 82.1,
+    "score": 81.9,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；altermagnetism；期刊论文"
   },
@@ -568,7 +568,7 @@
     "image_source": "https://arxiv.org/html/2610.02794",
     "arxiv_id": "2610.02794",
     "relevance": 95,
-    "score": 81.9,
+    "score": 81.8,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -588,7 +588,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 81.9,
+    "score": 81.8,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -608,7 +608,7 @@
     "image_checked": "2026-11-28",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 81.9,
+    "score": 81.8,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -628,7 +628,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 81.9,
+    "score": 81.8,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -649,7 +649,7 @@
     "image_label": "出版商文章预览",
     "image_source": "https://doi.org/10.3389/fphy.2026.1992029",
     "relevance": 95,
-    "score": 80.7,
+    "score": 80.6,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文"
   },
@@ -667,7 +667,7 @@
     ],
     "authors": [],
     "relevance": 95,
-    "score": 80.7,
+    "score": 80.6,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文",
     "arxiv_id": "",
@@ -691,7 +691,7 @@
     "image_source": "https://arxiv.org/html/2604.19661",
     "arxiv_id": "2604.19661",
     "relevance": 95,
-    "score": 80.6,
+    "score": 80.5,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文"
   },
@@ -711,7 +711,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 80.6,
+    "score": 80.5,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文"
   },
@@ -732,7 +732,7 @@
     "image_label": "出版商文章预览",
     "image_source": "https://doi.org/10.1038/s44306-026-00162-y",
     "relevance": 80,
-    "score": 80.3,
+    "score": 80.2,
     "journal_priority": true,
     "reason": "自旋存储；重点关注期刊"
   },
@@ -754,7 +754,7 @@
     "image_source": "https://arxiv.org/html/2610.29366",
     "arxiv_id": "2610.29366",
     "relevance": 95,
-    "score": 79.4,
+    "score": 79.3,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -774,7 +774,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 79.3,
+    "score": 79.2,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -794,7 +794,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 79.3,
+    "score": 79.2,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -814,7 +814,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "2610.09950",
     "relevance": 95,
-    "score": 79.1,
+    "score": 78.9,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -834,7 +834,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 78.6,
+    "score": 78.5,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文"
   },
@@ -854,7 +854,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 78.5,
+    "score": 78.4,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -874,7 +874,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 78.5,
+    "score": 78.4,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -895,7 +895,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 78.4,
+    "score": 78.3,
     "journal_priority": false,
     "reason": "自旋存储；AI for spintronics；期刊论文"
   },
@@ -915,7 +915,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 78.2,
+    "score": 78.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -935,7 +935,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 77.7,
+    "score": 77.6,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -957,7 +957,7 @@
     "image_source": "https://arxiv.org/html/2605.10602",
     "arxiv_id": "2605.10602",
     "relevance": 95,
-    "score": 77.7,
+    "score": 77.6,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文"
   },
@@ -979,7 +979,7 @@
     "image_source": "https://arxiv.org/html/2603.26079",
     "arxiv_id": "2603.26079",
     "relevance": 95,
-    "score": 77.6,
+    "score": 77.5,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -999,7 +999,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 77.6,
+    "score": 77.5,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -1019,7 +1019,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "2609.04594",
     "relevance": 95,
-    "score": 77.5,
+    "score": 77.4,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -1039,7 +1039,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 77.4,
+    "score": 77.3,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -1060,7 +1060,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 77.4,
+    "score": 77.3,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；自旋存储；期刊论文"
   },
@@ -1080,7 +1080,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 76.8,
+    "score": 76.7,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -1100,9 +1100,62 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 80,
-    "score": 76.7,
+    "score": 76.6,
     "journal_priority": true,
     "reason": "altermagnetism；重点关注期刊"
+  },
+  {
+    "id": "2612.06160",
+    "title": "Twist-Chirality Correspondence in Homobilayers: Reversal of Radial Edelstein Effect and Altermagnetic Spin Splitting",
+    "summary": "We establish when opposite twists in homobilayers produce structural enantiomers and when this relation enforces sign changes in spin-dependent observables. For direct twisting about a fixed center without interlayer sliding, an improper monolayer symmetry fixing that center guarantees an improper mapping between opposite-twist structures. Without such a symmetry, at most countably many angles admit this mapping. Mirror-assisted twisting guarantees the mapping for any parent symmetry, yielding enantiomers for chiral bilayers. For homobilayers with D3, D4, or D6 symmetry, an enantiomeric relation between opposite twists enforces a sign change of the purely radial Edelstein response. First-principles calculations show such reversal in 2H-MoTe2 and no overall sign reversal in SnP2Se6, whose opposite-twist structures lack the enantiomeric relation. For collinear altermagnets whose opposite-twist structures are related by a horizontal mirror, twist reversal changes the sign of the nonrelativistic spin splitting throughout the two-dimensional Brillouin zone at fixed layer-resolved magnetic order, as illustrated by 2H-VSe2 and 1T-NiCl2. Our results establish when twist reversal switches structural chirality and when that switch enforces spin reversal.",
+    "date": "2026-12-03",
+    "updated": "2026-12-03T17:47:47Z",
+    "url": "https://arxiv.org/abs/2612.06160v1",
+    "tags": [
+      "altermagnetism"
+    ],
+    "source": "arXiv · 预印本",
+    "authors": [
+      "Weiyi Pan",
+      "Jaroslav Fabian"
+    ],
+    "relevance": 95,
+    "score": 76.4,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充",
+    "image": "https://arxiv.org/html/2612.06160v1/1.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.06160"
+  },
+  {
+    "id": "2612.06080",
+    "title": "Symmetry-Driven Electrical Control of Majorana Fusion and Braiding via Altermagnetism",
+    "summary": "Fusion and braiding of Majorana zero modes (MZMs) are central to establishing their non-Abelian nature and harnessing it for topological quantum computing. These operations require local control of superconducting topology, commonly achieved by electrically tuning the chemical potential. However, disorder-induced potential inhomogeneities complicate such tuning, while gate voltages often simultaneously modify other parameters governing the topological phase, hindering precise MZM control. Here we reveal how magnetic crystal symmetry provides a distinct route to electrical manipulation of MZMs by controlling the spin splitting itself. Combining symmetry analysis, tight-binding models, and first-principles calculations, we show how an electric field transforms a spin-degenerate antiferromagnet into an altermagnet, allowing for continuous tuning and reversal of its characteristic momentum-alternating spin splitting. Integrating such electric-field-controllable altermagnets into planar Josephson junctions enables electrically driven topological transitions and the emergence of MZMs without an applied Zeeman field. Remarkably, through tailored sequences of local gate voltages, we translate electrical control of spin splitting into spatial control of MZMs, thereby establishing protocols for their fusion and braiding in two-dimensional junction networks. Our findings establish a symmetry-driven control principle for topological superconductivity, bridging electrically tunable altermagnetism and programmable Majorana networks.",
+    "date": "2026-12-03",
+    "updated": "2026-12-03T17:05:16Z",
+    "url": "https://arxiv.org/abs/2612.06080v1",
+    "tags": [
+      "altermagnetism"
+    ],
+    "source": "arXiv · 预印本",
+    "authors": [
+      "Wei Tu",
+      "Richang Huang",
+      "Ziye Zhu",
+      "Xunkai Duan",
+      "Yongliang Hu",
+      "Xianzhang Chen",
+      "Wei Qin",
+      "Zhenyu Zhang",
+      "Tong Zhou"
+    ],
+    "relevance": 95,
+    "score": 76.4,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充",
+    "image": "https://arxiv.org/html/2612.06080v1/Figure1.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.06080"
   },
   {
     "id": "10.1038/s43246-026-01343-2",
@@ -1120,7 +1173,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 76.4,
+    "score": 76.3,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；期刊论文"
   },
@@ -1143,11 +1196,11 @@
       "Chen Wang",
       "Jia Zhang"
     ],
+    "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 76.4,
+    "score": 76.3,
     "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
-    "image_checked": "2026-12-03"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2612.03259",
@@ -1166,11 +1219,11 @@
       "Qi Zhang",
       "Shen V. Chong"
     ],
+    "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 76.4,
+    "score": 76.3,
     "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
-    "image_checked": "2026-12-03"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2612.03247",
@@ -1189,13 +1242,13 @@
       "Qi Zhang",
       "Shen V. Chong"
     ],
-    "relevance": 95,
-    "score": 76.4,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2612.03247v1/Fig1.png",
     "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.03247"
+    "image_source": "https://arxiv.org/html/2612.03247",
+    "relevance": 95,
+    "score": 76.3,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "10.1088/1361-6633/ae9e46",
@@ -1215,7 +1268,7 @@
     "image_source": "https://arxiv.org/html/2510.09170",
     "arxiv_id": "2510.09170",
     "relevance": 95,
-    "score": 76.3,
+    "score": 76.2,
     "journal_priority": false,
     "reason": "altermagnetism；期刊论文"
   },
@@ -1235,13 +1288,13 @@
       "Biplab Sanyal",
       "Jonas Fransson"
     ],
-    "relevance": 95,
-    "score": 76.3,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2612.01564v1/fig1_mnbr4.png",
     "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.01564"
+    "image_source": "https://arxiv.org/html/2612.01564",
+    "relevance": 95,
+    "score": 76.2,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2612.01456",
@@ -1257,13 +1310,13 @@
     "authors": [
       "Evgeny A. Stepanov"
     ],
-    "relevance": 95,
-    "score": 76.3,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2612.01456v1/DFT.png",
     "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.01456"
+    "image_source": "https://arxiv.org/html/2612.01456",
+    "relevance": 95,
+    "score": 76.2,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "10.1002/rar2.70532",
@@ -1282,7 +1335,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 95,
-    "score": 76.2,
+    "score": 76.1,
     "journal_priority": false,
     "reason": "自旋存储；altermagnetism；期刊论文"
   },
@@ -1308,7 +1361,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.40938",
     "relevance": 95,
-    "score": 76.2,
+    "score": 76.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -1331,7 +1384,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.40484",
     "relevance": 95,
-    "score": 76.2,
+    "score": 76.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -1354,57 +1407,9 @@
       "Ramón Aguado",
       "Rubén Seoane Souto"
     ],
-    "relevance": 95,
-    "score": 76.2,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2611.41821v1/Fig2.png",
     "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2611.41821"
-  },
-  {
-    "id": "2611.40096",
-    "title": "Strong Altermagnetic Spin Splitting and How It Arises from Nonmagnetic Atoms",
-    "summary": "Altermagnets exhibit simultaneously zero net magnetization and nonrelativistic spin splitting, allowed by their altermagnetic crystal spin symmetry. However, the strength of the altermagnetic spin splitting (AMSS) is determined by the specific material properties. Here, we provide an understanding of and guidance on how to identify the relevant spin-dependent hoppings that give rise to AMSS. We demonstrate this by identifying a minimal model with altermagnetic crystal spin symmetry, which counterintuitively gives a fully spin-degenerate band structure. This provides the starting point to identify the relevant sources of AMSS by enabling various hopping channels. A visual understanding of this result is that, when the hopping paths connecting sites within a spin sublattice have the nonmagnetic crystal symmetry, they do not contribute to AMSS. Conversely, when these hopping paths are related between sublattices by the altermagnetic compensating spin symmetries, they give rise to AMSS. This insight allows us to create a systematic algorithm which identifies these paths from the crystal structure through the Green's function expansion of the tight-binding Hamiltonian. The algorithm recovers the paths identified visually in our models and agrees with previous findings on specific materials. We propose this algorithm as a tool to identify material classes that can lead to large AMSS.",
-    "date": "2026-11-29",
-    "updated": "2026-11-29T22:03:16Z",
-    "url": "https://arxiv.org/abs/2611.40096v1",
-    "tags": [
-      "altermagnetism"
-    ],
-    "source": "arXiv · 预印本",
-    "authors": [
-      "Jonathan P. Mock",
-      "Wells Hero",
-      "Colin Lange",
-      "Rodrigo Jaeschke-Ubiergo",
-      "Jairo Sinova",
-      "Artem Abanov"
-    ],
-    "image_checked": "2026-12-01",
-    "relevance": 95,
-    "score": 76.1,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充"
-  },
-  {
-    "id": "2611.39637",
-    "title": "Bulk $g$-wave altermagnetism induced mode selectivity in skyrmion tubes",
-    "summary": "Altermagnetic skyrmions have attracted interest in spintronics for their symmetry-dependent shapes and motion. Although skyrmions in $d$-wave altermagnets have been studied, the formation of skyrmions in bulk $g$-wave altermagnets remains unclear. Using a frustrated atomistic spin model, we find skyrmion tubes in bulk $g$-wave altermagnets are distinct from their $d$-wave counterparts. The $g$-wave symmetry has no effect on their static configurations and energies, which are consistent with those of the corresponding antiferromagnetic model without altermagnetism. Its influence instead emerges in the energy curvature. Indeed, the altermagnetism selectively modifies the curvature, with the selectivity embodied in both the tube axis and in-plane angular structure. For the former, the $g$-wave contribution to the Hessian vanishes at the axial nodes, $q_zc=0,π$, and allows modifications only away from these nodes, revealing an out-of-plane signature of altermagnetism in the skyrmion modes. For the latter, the $g$-wave symmetry acting on a mode component of angular order $m$ selectively produces components of orders $m\\pm3$, while the breathing-like mode offers an obvious manifestation in its threefold deformation. These features of selectivity also extend to dynamic eigenmodes. Our results provide a comprehensive framework for understanding bulk $g$-wave altermagnetic skyrmion tubes, offering new insights into the $g$-wave altermagnetic symmetry.",
-    "date": "2026-11-29",
-    "updated": "2026-11-29T12:49:51Z",
-    "url": "https://arxiv.org/abs/2611.39637v1",
-    "tags": [
-      "altermagnetism"
-    ],
-    "source": "arXiv · 预印本",
-    "authors": [
-      "Yuchi Yang",
-      "Yusheng Hou"
-    ],
-    "image": "https://arxiv.org/html/2611.39637v1/fig3.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2611.39637",
+    "image_source": "https://arxiv.org/html/2611.41821",
     "relevance": 95,
     "score": 76.1,
     "journal_priority": false,
@@ -1431,6 +1436,54 @@
     "reason": "自旋存储；重点关注期刊"
   },
   {
+    "id": "2611.40096",
+    "title": "Strong Altermagnetic Spin Splitting and How It Arises from Nonmagnetic Atoms",
+    "summary": "Altermagnets exhibit simultaneously zero net magnetization and nonrelativistic spin splitting, allowed by their altermagnetic crystal spin symmetry. However, the strength of the altermagnetic spin splitting (AMSS) is determined by the specific material properties. Here, we provide an understanding of and guidance on how to identify the relevant spin-dependent hoppings that give rise to AMSS. We demonstrate this by identifying a minimal model with altermagnetic crystal spin symmetry, which counterintuitively gives a fully spin-degenerate band structure. This provides the starting point to identify the relevant sources of AMSS by enabling various hopping channels. A visual understanding of this result is that, when the hopping paths connecting sites within a spin sublattice have the nonmagnetic crystal symmetry, they do not contribute to AMSS. Conversely, when these hopping paths are related between sublattices by the altermagnetic compensating spin symmetries, they give rise to AMSS. This insight allows us to create a systematic algorithm which identifies these paths from the crystal structure through the Green's function expansion of the tight-binding Hamiltonian. The algorithm recovers the paths identified visually in our models and agrees with previous findings on specific materials. We propose this algorithm as a tool to identify material classes that can lead to large AMSS.",
+    "date": "2026-11-29",
+    "updated": "2026-11-29T22:03:16Z",
+    "url": "https://arxiv.org/abs/2611.40096v1",
+    "tags": [
+      "altermagnetism"
+    ],
+    "source": "arXiv · 预印本",
+    "authors": [
+      "Jonathan P. Mock",
+      "Wells Hero",
+      "Colin Lange",
+      "Rodrigo Jaeschke-Ubiergo",
+      "Jairo Sinova",
+      "Artem Abanov"
+    ],
+    "image_checked": "2026-12-01",
+    "relevance": 95,
+    "score": 75.9,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充"
+  },
+  {
+    "id": "2611.39637",
+    "title": "Bulk $g$-wave altermagnetism induced mode selectivity in skyrmion tubes",
+    "summary": "Altermagnetic skyrmions have attracted interest in spintronics for their symmetry-dependent shapes and motion. Although skyrmions in $d$-wave altermagnets have been studied, the formation of skyrmions in bulk $g$-wave altermagnets remains unclear. Using a frustrated atomistic spin model, we find skyrmion tubes in bulk $g$-wave altermagnets are distinct from their $d$-wave counterparts. The $g$-wave symmetry has no effect on their static configurations and energies, which are consistent with those of the corresponding antiferromagnetic model without altermagnetism. Its influence instead emerges in the energy curvature. Indeed, the altermagnetism selectively modifies the curvature, with the selectivity embodied in both the tube axis and in-plane angular structure. For the former, the $g$-wave contribution to the Hessian vanishes at the axial nodes, $q_zc=0,π$, and allows modifications only away from these nodes, revealing an out-of-plane signature of altermagnetism in the skyrmion modes. For the latter, the $g$-wave symmetry acting on a mode component of angular order $m$ selectively produces components of orders $m\\pm3$, while the breathing-like mode offers an obvious manifestation in its threefold deformation. These features of selectivity also extend to dynamic eigenmodes. Our results provide a comprehensive framework for understanding bulk $g$-wave altermagnetic skyrmion tubes, offering new insights into the $g$-wave altermagnetic symmetry.",
+    "date": "2026-11-29",
+    "updated": "2026-11-29T12:49:51Z",
+    "url": "https://arxiv.org/abs/2611.39637v1",
+    "tags": [
+      "altermagnetism"
+    ],
+    "source": "arXiv · 预印本",
+    "authors": [
+      "Yuchi Yang",
+      "Yusheng Hou"
+    ],
+    "image": "https://arxiv.org/html/2611.39637v1/fig3.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2611.39637",
+    "relevance": 95,
+    "score": 75.9,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充"
+  },
+  {
     "id": "2611.38990",
     "title": "Interplay of field-induced magnetic phases and magneto-transport properties in the kagome antiferromagnet TbTi3Bi4",
     "summary": "Magnetic kagome materials provide a fertile platform for exploring the interplay between frustrated magnetism and electronic transport. This study investigates the anisotropic magnetic and magneto-transport properties of TbTi3Bi4 single crystals using dc magnetization, ac susceptibility, specific heat, and electrical transport measurements. For a magnetic field applied along the [100] direction, TbTi3Bi4 exhibits sharp metamagnetic transitions (MMTs) and fractional magnetization plateaus in the field-dependent dc magnetization M (H) data, giving rise to rich magnetic phases driven by strong magnetic anisotropy and competing magnetic interactions. Here, we show that the two metamagnetic transitions in TbTi3Bi4 are fundamentally distinct, based on the ac susceptibility measurements. While both transitions appear as sharp steps, only the second metamagnetic transition exhibits frequency dependence in ac susceptibility, indicating slow non-equilibrium spin dynamics that are absent at the first metamagnetic transition. This is corroborated by the Hall resistivity, which shows a pronounced peak near the second metamagnetic transition. Analysis of the Hall response suggests that this feature may originate from an enhanced anomalous Hall contribution arising from domain-wall scattering or other non-equilibrium magnetic textures. These results demonstrate a strong coupling between field-induced magnetic phases and electronic transport in TbTi3Bi4 and provide new insights into the magneto-transport response of anisotropic kagome magnets. Our results establish TbTi3Bi4 as an anisotropic magnetic system in which nominally similar metamagnetic steps can have distinct character, detectable through the coupling between magnetic and transport properties.",
@@ -1454,7 +1507,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.38990",
     "relevance": 95,
-    "score": 75.9,
+    "score": 75.8,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -1480,7 +1533,7 @@
     ],
     "image_checked": "2026-12-01",
     "relevance": 95,
-    "score": 75.7,
+    "score": 75.6,
     "journal_priority": false,
     "reason": "自旋存储；altermagnetism；预印本补充"
   },
@@ -1502,57 +1555,9 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.35526",
     "relevance": 95,
-    "score": 75.7,
+    "score": 75.6,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
-  },
-  {
-    "id": "2611.34665",
-    "title": "Transverse Shifts Driven by Geometric Orbital Torque in Altermagnets",
-    "summary": "Anomalous transverse shifts in interface reflection are conventionally attributed to spin-orbit coupling or its pseudospin analogue. Here, we uncover a distinct geometric mechanism driven solely by an orbital torque arising from Fermi-surface anisotropy. During total reflection, an incident wave packet penetrates the anisotropic transmitted medium as an evanescent wave. There, the broken rotational symmetry about the interface normal exerts an orbital torque, and the accumulated angular impulse---the product of the torque and the dwell time---leads to a transverse spatial shift. Applying this mechanism to altermagnets without spin-orbit coupling, we show that the orbital torque is odd in spin. As a consequence, the two spin channels are deflected to opposite sides of the incident plane, giving an intrinsic spatial spin separation in altermagnets. The shift also inherits the angular symmetry of the altermagnetic spin splitting and is strongly enhanced near the onset of total reflection. Our work thus uncovers a new mechanism for transverse shifts, predicts a novel spin separation effect in altermagnets, and offers a direct probe of the altermagnetic order.",
-    "date": "2026-11-25",
-    "updated": "2026-11-25T16:35:22Z",
-    "url": "https://arxiv.org/abs/2611.34665v1",
-    "tags": [
-      "altermagnetism"
-    ],
-    "source": "arXiv · 预印本",
-    "authors": [
-      "Runze Li",
-      "Yugui Yao",
-      "Zhi-Ming Yu"
-    ],
-    "image": "https://arxiv.org/html/2611.34665v1/fig1.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2611.34665",
-    "relevance": 95,
-    "score": 75.6,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充"
-  },
-  {
-    "id": "2611.35336",
-    "title": "Altermagnetic spin splitting across the Slater-Mott crossover",
-    "summary": "Momentum-dependent spin splitting distinguishes altermagnets from conventional collinear antiferromagnets, yet many candidate materials host strong electronic correlations. Clarifying how this splitting evolves as interactions reshape the electronic structure is essential to connect the underlying magnetic order with spectroscopic measurements. Employing Hartree-Fock theory and dynamical mean-field theory (DMFT), we systematically trace the spin-resolved spectral functions of a $g$-wave altermagnetic Hubbard model across the Slater-Mott crossover and under finite electron doping. At half filling, the DMFT spin splitting reaches a maximum at intermediate coupling and shrinks at stronger interactions, even though the staggered magnetic moment approaches saturation. This nonmonotonic behavior reflects the competition between increasing spin-sublattice locking and dynamical band renormalization. At strong coupling, electron doping rapidly screens the low-frequency exchange field, and the splitting decreases approximately in proportion to the ordered moment, in sharp contrast to the Hartree-Fock prediction, where it remains close to saturation. The single-particle spectra display a pronounced redistribution of spectral weight between the two spin branches and into a ladder of spin-polaron sidebands, while at strong coupling the first moments of the removal spectra closely track the Hartree-Fock dispersions. We show that the unequal weights of the two spin branches originate from the frequency dependence of the local self-energy near the gap edge. Our findings demonstrate that the magnitude of the ordered altermagnetic moment alone does not govern the energy splittings and spectral intensities of the quasiparticles.",
-    "date": "2026-11-25",
-    "updated": "2026-11-25T23:55:19Z",
-    "url": "https://arxiv.org/abs/2611.35336v1",
-    "tags": [
-      "altermagnetism"
-    ],
-    "source": "arXiv · 预印本",
-    "authors": [
-      "Philipp Werner",
-      "Francesco Petocchi",
-      "Sayed Ali Akbar Ghorashi"
-    ],
-    "image": "https://arxiv.org/html/2611.35336v1/fig10_u15_v6.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2611.35336",
-    "relevance": 95,
-    "score": 75.6,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "10.1088/1361-648x/ae9f08",
@@ -1828,6 +1833,54 @@
     "image_source": "https://arxiv.org/html/2602.12998"
   },
   {
+    "id": "2611.34665",
+    "title": "Transverse Shifts Driven by Geometric Orbital Torque in Altermagnets",
+    "summary": "Anomalous transverse shifts in interface reflection are conventionally attributed to spin-orbit coupling or its pseudospin analogue. Here, we uncover a distinct geometric mechanism driven solely by an orbital torque arising from Fermi-surface anisotropy. During total reflection, an incident wave packet penetrates the anisotropic transmitted medium as an evanescent wave. There, the broken rotational symmetry about the interface normal exerts an orbital torque, and the accumulated angular impulse---the product of the torque and the dwell time---leads to a transverse spatial shift. Applying this mechanism to altermagnets without spin-orbit coupling, we show that the orbital torque is odd in spin. As a consequence, the two spin channels are deflected to opposite sides of the incident plane, giving an intrinsic spatial spin separation in altermagnets. The shift also inherits the angular symmetry of the altermagnetic spin splitting and is strongly enhanced near the onset of total reflection. Our work thus uncovers a new mechanism for transverse shifts, predicts a novel spin separation effect in altermagnets, and offers a direct probe of the altermagnetic order.",
+    "date": "2026-11-25",
+    "updated": "2026-11-25T16:35:22Z",
+    "url": "https://arxiv.org/abs/2611.34665v1",
+    "tags": [
+      "altermagnetism"
+    ],
+    "source": "arXiv · 预印本",
+    "authors": [
+      "Runze Li",
+      "Yugui Yao",
+      "Zhi-Ming Yu"
+    ],
+    "image": "https://arxiv.org/html/2611.34665v1/fig1.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2611.34665",
+    "relevance": 95,
+    "score": 75.5,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充"
+  },
+  {
+    "id": "2611.35336",
+    "title": "Altermagnetic spin splitting across the Slater-Mott crossover",
+    "summary": "Momentum-dependent spin splitting distinguishes altermagnets from conventional collinear antiferromagnets, yet many candidate materials host strong electronic correlations. Clarifying how this splitting evolves as interactions reshape the electronic structure is essential to connect the underlying magnetic order with spectroscopic measurements. Employing Hartree-Fock theory and dynamical mean-field theory (DMFT), we systematically trace the spin-resolved spectral functions of a $g$-wave altermagnetic Hubbard model across the Slater-Mott crossover and under finite electron doping. At half filling, the DMFT spin splitting reaches a maximum at intermediate coupling and shrinks at stronger interactions, even though the staggered magnetic moment approaches saturation. This nonmonotonic behavior reflects the competition between increasing spin-sublattice locking and dynamical band renormalization. At strong coupling, electron doping rapidly screens the low-frequency exchange field, and the splitting decreases approximately in proportion to the ordered moment, in sharp contrast to the Hartree-Fock prediction, where it remains close to saturation. The single-particle spectra display a pronounced redistribution of spectral weight between the two spin branches and into a ladder of spin-polaron sidebands, while at strong coupling the first moments of the removal spectra closely track the Hartree-Fock dispersions. We show that the unequal weights of the two spin branches originate from the frequency dependence of the local self-energy near the gap edge. Our findings demonstrate that the magnitude of the ordered altermagnetic moment alone does not govern the energy splittings and spectral intensities of the quasiparticles.",
+    "date": "2026-11-25",
+    "updated": "2026-11-25T23:55:19Z",
+    "url": "https://arxiv.org/abs/2611.35336v1",
+    "tags": [
+      "altermagnetism"
+    ],
+    "source": "arXiv · 预印本",
+    "authors": [
+      "Philipp Werner",
+      "Francesco Petocchi",
+      "Sayed Ali Akbar Ghorashi"
+    ],
+    "image": "https://arxiv.org/html/2611.35336v1/fig10_u15_v6.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2611.35336",
+    "relevance": 95,
+    "score": 75.5,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充"
+  },
+  {
     "id": "2611.33294",
     "title": "Spin superfluid transport of magnons in altermagnetic insulators",
     "summary": "We study the spin superfluidity for Lieb and inverse Lieb lattices in altermagnets, which enables coherent transport of spin angular momentum carried by the phase of an easy-plane Néel order. The easy-plane anisotropy supplies the $U(1)$ platform, while the nonrelativistic spin splitting generates sublattice-alternating exchange imbalance with $B_{1g}$ symmetry. Via a continuum theory and Landau-Lifshitz-Gilbert simulations, we find that the Goldstone mode becomes quadratic at the critical stability boundary. An axial phase gradient transfers phase-channel spectral weight to the gapped mode, whereas a diagonal flow leaves these signatures absent. The spin superfluid exhibits momentum-space anisotropy due to the chiral-splitting magnon dispersion, while strong fields or elevated temperatures suppress phase coherence. Accounting for the contribution of thermal magnons at the interface, we present that the critical spin flow varies with the injection angle under the altermagnetic crystal-field effects. The spin-superfluid decay length scales with the interfacial spin-mixing conductance, which can be measured by the spin Hall magnetoresistance and spin Seebeck effect. Our findings establish altermagnetic insulators, particularly $\\mathrm{La_2O_3FeMnSe_2}$, as promising platforms for low-dissipation spin transport.",
@@ -1847,7 +1900,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.33294",
     "relevance": 95,
-    "score": 75.5,
+    "score": 75.4,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -1871,7 +1924,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.30865",
     "relevance": 95,
-    "score": 75.4,
+    "score": 75.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -1894,7 +1947,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.30649",
     "relevance": 95,
-    "score": 75.4,
+    "score": 75.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -1919,7 +1972,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.29976",
     "relevance": 95,
-    "score": 75.4,
+    "score": 75.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -1944,7 +1997,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.31548",
     "relevance": 95,
-    "score": 75.4,
+    "score": 75.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -1974,7 +2027,7 @@
     ],
     "image_checked": "2026-12-01",
     "relevance": 95,
-    "score": 75.2,
+    "score": 75.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2005,7 +2058,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.27072",
     "relevance": 95,
-    "score": 75.1,
+    "score": 74.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2022,12 +2075,12 @@
       "自旋存储"
     ],
     "authors": [],
-    "relevance": 80,
-    "score": 74.9,
-    "journal_priority": false,
-    "reason": "自旋存储；期刊论文",
+    "image_checked": "2026-12-03",
     "arxiv_id": "",
-    "image_checked": "2026-12-03"
+    "relevance": 80,
+    "score": 74.8,
+    "journal_priority": false,
+    "reason": "自旋存储；期刊论文"
   },
   {
     "id": "2611.25755",
@@ -2051,7 +2104,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.25755",
     "relevance": 95,
-    "score": 74.9,
+    "score": 74.8,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -2075,7 +2128,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.26725",
     "relevance": 95,
-    "score": 74.9,
+    "score": 74.8,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2101,7 +2154,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.25284",
     "relevance": 95,
-    "score": 74.8,
+    "score": 74.7,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2125,7 +2178,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.22750",
     "relevance": 95,
-    "score": 74.7,
+    "score": 74.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2149,7 +2202,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.20952",
     "relevance": 95,
-    "score": 74.6,
+    "score": 74.5,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2171,7 +2224,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.20632",
     "relevance": 95,
-    "score": 74.6,
+    "score": 74.5,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -2195,7 +2248,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.20235",
     "relevance": 95,
-    "score": 74.5,
+    "score": 74.4,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2217,7 +2270,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.19574",
     "relevance": 95,
-    "score": 74.4,
+    "score": 74.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2244,7 +2297,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.18182",
     "relevance": 95,
-    "score": 74.3,
+    "score": 74.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2271,7 +2324,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.18840",
     "relevance": 95,
-    "score": 74.3,
+    "score": 74.2,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -2293,7 +2346,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.15438",
     "relevance": 95,
-    "score": 74.1,
+    "score": 73.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2316,7 +2369,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.15152",
     "relevance": 95,
-    "score": 74.1,
+    "score": 73.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2340,7 +2393,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.10706",
     "relevance": 95,
-    "score": 73.6,
+    "score": 73.5,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2369,7 +2422,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 73.5,
+    "score": 73.4,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2392,7 +2445,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 73.5,
+    "score": 73.4,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -2415,7 +2468,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.04937",
     "relevance": 95,
-    "score": 73.2,
+    "score": 73.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2438,7 +2491,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.04214",
     "relevance": 95,
-    "score": 73.2,
+    "score": 73.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2463,7 +2516,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.05174",
     "relevance": 95,
-    "score": 73.2,
+    "score": 73.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -2492,7 +2545,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.04675",
     "relevance": 95,
-    "score": 73.2,
+    "score": 73.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -2512,7 +2565,7 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 80,
-    "score": 73.1,
+    "score": 73.0,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -2535,7 +2588,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.03492",
     "relevance": 95,
-    "score": 73.1,
+    "score": 72.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2559,7 +2612,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.03180",
     "relevance": 95,
-    "score": 73.1,
+    "score": 72.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2582,7 +2635,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 72.9,
+    "score": 72.8,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2610,7 +2663,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.01848",
     "relevance": 95,
-    "score": 72.9,
+    "score": 72.8,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2640,7 +2693,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.00622",
     "relevance": 95,
-    "score": 72.8,
+    "score": 72.7,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2663,7 +2716,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.41161",
     "relevance": 95,
-    "score": 72.7,
+    "score": 72.6,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -2698,7 +2751,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.41797",
     "relevance": 95,
-    "score": 72.7,
+    "score": 72.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2721,7 +2774,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.41589",
     "relevance": 95,
-    "score": 72.7,
+    "score": 72.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2742,7 +2795,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 72.7,
+    "score": 72.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2765,7 +2818,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.41414",
     "relevance": 95,
-    "score": 72.7,
+    "score": 72.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2790,29 +2843,9 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.41274",
     "relevance": 95,
-    "score": 72.7,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充"
-  },
-  {
-    "id": "10.1088/1361-6463/aec0a8",
-    "doi": "10.1088/1361-6463/aec0a8",
-    "title": "Perpendicular magnetic tunnel junctions in the broader spintronics landscape: a comprehensive review of spin transfer torque, voltage-controlled magnetic anisotropy, spin-orbit torque, and optical control",
-    "summary": "Abstract \n                   Magnetic tunnel junctions (MTJs) have emerged as a cornerstone of next-generation spintronic memory and computing, yet no single control paradigm offers a universal solution across all performance dimensions. This review provides a comprehensive survey of MTJ switching mechanisms, from established perpendicular spin-transfer torque (p-STT) to voltage-controlled magnetic anisotropy (VCMA), spin-orbit torque (SOT), all-optical control, and hybrid combinations thereof.We begin with p-STT MTJs, examining their materials physics, simulation frameworks, and integration maturity, while critically addressing persistent limitations including write-current endurance, read disturb, stochastic switching, and scalability constraints below 20nm. We then turn to VCMA-based devices, where interfacial engineering in CoFeB/MgO heterostructures enables sub-volt, ultralow-power operation. SOT architectures follow, leveraging the spin Hall effect in heavy-metal/ferromagnet bilayers to achieve sub-nanosecond, three-terminal switching . We subsequently survey emerging all-optical control strategies, including the inverse Faraday effect and plasmon-enhanced photothermal switching in ferrimagnetic heterostructures, unlocking picosecond and potentially terahertz-rate operation. Finally, hybrid schemes including STT+VCMA, STT+SOT, voltage gated SOT, and optically-assisted electrical switching are examined, revealing synergistic pathways to overcome the individual bottlenecks of each mechanism. For each paradigm, key physical effects, material strategies, performance metrics, applications, and remaining challenges are discussed.",
-    "date": "2026-11-11",
-    "url": "https://doi.org/10.1088/1361-6463/aec0a8",
-    "journal": "Journal of Physics D: Applied Physics",
-    "source": "Journal of Physics D: Applied Physics",
-    "tags": [
-      "自旋存储"
-    ],
-    "authors": [],
-    "image_checked": "2026-11-28",
-    "arxiv_id": "",
-    "relevance": 80,
     "score": 72.6,
     "journal_priority": false,
-    "reason": "自旋存储；期刊论文"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2610.40215",
@@ -2834,7 +2867,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.40215",
     "relevance": 95,
-    "score": 72.6,
+    "score": 72.5,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -2858,7 +2891,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.39703",
     "relevance": 95,
-    "score": 72.6,
+    "score": 72.5,
     "journal_priority": false,
     "reason": "自旋存储；AI for spintronics；预印本补充"
   },
@@ -2881,7 +2914,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.39625",
     "relevance": 95,
-    "score": 72.6,
+    "score": 72.5,
     "journal_priority": false,
     "reason": "自旋存储；AI for spintronics；预印本补充"
   },
@@ -2910,7 +2943,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.40870",
     "relevance": 95,
-    "score": 72.6,
+    "score": 72.5,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2937,7 +2970,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.40410",
     "relevance": 95,
-    "score": 72.6,
+    "score": 72.5,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -2957,9 +2990,29 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 72.6,
+    "score": 72.5,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
+  },
+  {
+    "id": "10.1088/1361-6463/aec0a8",
+    "doi": "10.1088/1361-6463/aec0a8",
+    "title": "Perpendicular magnetic tunnel junctions in the broader spintronics landscape: a comprehensive review of spin transfer torque, voltage-controlled magnetic anisotropy, spin-orbit torque, and optical control",
+    "summary": "Abstract \n                   Magnetic tunnel junctions (MTJs) have emerged as a cornerstone of next-generation spintronic memory and computing, yet no single control paradigm offers a universal solution across all performance dimensions. This review provides a comprehensive survey of MTJ switching mechanisms, from established perpendicular spin-transfer torque (p-STT) to voltage-controlled magnetic anisotropy (VCMA), spin-orbit torque (SOT), all-optical control, and hybrid combinations thereof.We begin with p-STT MTJs, examining their materials physics, simulation frameworks, and integration maturity, while critically addressing persistent limitations including write-current endurance, read disturb, stochastic switching, and scalability constraints below 20nm. We then turn to VCMA-based devices, where interfacial engineering in CoFeB/MgO heterostructures enables sub-volt, ultralow-power operation. SOT architectures follow, leveraging the spin Hall effect in heavy-metal/ferromagnet bilayers to achieve sub-nanosecond, three-terminal switching . We subsequently survey emerging all-optical control strategies, including the inverse Faraday effect and plasmon-enhanced photothermal switching in ferrimagnetic heterostructures, unlocking picosecond and potentially terahertz-rate operation. Finally, hybrid schemes including STT+VCMA, STT+SOT, voltage gated SOT, and optically-assisted electrical switching are examined, revealing synergistic pathways to overcome the individual bottlenecks of each mechanism. For each paradigm, key physical effects, material strategies, performance metrics, applications, and remaining challenges are discussed.",
+    "date": "2026-11-11",
+    "url": "https://doi.org/10.1088/1361-6463/aec0a8",
+    "journal": "Journal of Physics D: Applied Physics",
+    "source": "Journal of Physics D: Applied Physics",
+    "tags": [
+      "自旋存储"
+    ],
+    "authors": [],
+    "image_checked": "2026-11-28",
+    "arxiv_id": "",
+    "relevance": 80,
+    "score": 72.4,
+    "journal_priority": false,
+    "reason": "自旋存储；期刊论文"
   },
   {
     "id": "2610.38491",
@@ -2988,7 +3041,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 72.5,
+    "score": 72.4,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3011,7 +3064,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.37754",
     "relevance": 95,
-    "score": 72.4,
+    "score": 72.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3040,7 +3093,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.37367",
     "relevance": 95,
-    "score": 72.4,
+    "score": 72.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3075,7 +3128,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.34736",
     "relevance": 95,
-    "score": 72.3,
+    "score": 72.2,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -3100,7 +3153,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.35855",
     "relevance": 95,
-    "score": 72.3,
+    "score": 72.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3131,7 +3184,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.35238",
     "relevance": 95,
-    "score": 72.3,
+    "score": 72.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3162,7 +3215,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.35236",
     "relevance": 95,
-    "score": 72.3,
+    "score": 72.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3185,7 +3238,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.34439",
     "relevance": 95,
-    "score": 72.2,
+    "score": 72.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -3220,7 +3273,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.34230",
     "relevance": 95,
-    "score": 72.2,
+    "score": 72.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -3264,7 +3317,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 71.9,
+    "score": 71.8,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3299,7 +3352,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.29708",
     "relevance": 95,
-    "score": 71.7,
+    "score": 71.6,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -3328,7 +3381,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.29366",
     "relevance": 95,
-    "score": 71.7,
+    "score": 71.6,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -3350,7 +3403,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.30536",
     "relevance": 95,
-    "score": 71.7,
+    "score": 71.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3373,7 +3426,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.30371",
     "relevance": 95,
-    "score": 71.7,
+    "score": 71.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3395,7 +3448,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.27173",
     "relevance": 95,
-    "score": 71.5,
+    "score": 71.4,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3424,7 +3477,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.24065",
     "relevance": 95,
-    "score": 71.2,
+    "score": 71.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -3447,7 +3500,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.23773",
     "relevance": 95,
-    "score": 71.2,
+    "score": 71.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3491,7 +3544,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.23375",
     "relevance": 95,
-    "score": 71.2,
+    "score": 71.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3516,7 +3569,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.22935",
     "relevance": 95,
-    "score": 71.2,
+    "score": 71.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3537,7 +3590,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 71.1,
+    "score": 70.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3567,7 +3620,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.21770",
     "relevance": 95,
-    "score": 71.1,
+    "score": 70.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3594,7 +3647,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.19793",
     "relevance": 95,
-    "score": 70.9,
+    "score": 70.8,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3617,7 +3670,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.19017",
     "relevance": 95,
-    "score": 70.8,
+    "score": 70.7,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3642,7 +3695,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.18441",
     "relevance": 95,
-    "score": 70.8,
+    "score": 70.7,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3665,7 +3718,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.16189",
     "relevance": 95,
-    "score": 70.7,
+    "score": 70.6,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -3689,7 +3742,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.16507",
     "relevance": 95,
-    "score": 70.7,
+    "score": 70.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3716,7 +3769,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.15630",
     "relevance": 95,
-    "score": 70.6,
+    "score": 70.5,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -3744,7 +3797,7 @@
       "Yixi Su"
     ],
     "relevance": 95,
-    "score": 70.4,
+    "score": 70.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.13444v1/fig1_v6_compressed.png",
@@ -3768,7 +3821,7 @@
       "Yu-Xian Li"
     ],
     "relevance": 95,
-    "score": 70.4,
+    "score": 70.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.13193v1/fig1.jpg",
@@ -3794,7 +3847,7 @@
       "Jinlong Yang"
     ],
     "relevance": 95,
-    "score": 70.4,
+    "score": 70.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.12900v1/fig2.png",
@@ -3830,7 +3883,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 70.3,
+    "score": 70.2,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -3853,7 +3906,7 @@
       "Jinlong Yang"
     ],
     "relevance": 95,
-    "score": 70.3,
+    "score": 70.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.12791v2/Figure_1.png",
@@ -3877,7 +3930,7 @@
       "Alexander A. Tsirlin"
     ],
     "relevance": 95,
-    "score": 70.3,
+    "score": 70.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.11838v1/fig1.png",
@@ -3928,7 +3981,7 @@
       "Ming Liu"
     ],
     "relevance": 95,
-    "score": 70.3,
+    "score": 70.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.11341v1/fig1.png",
@@ -3955,7 +4008,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 70.2,
+    "score": 70.1,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -3975,7 +4028,7 @@
       "Andrew M. Rappe"
     ],
     "relevance": 95,
-    "score": 70.2,
+    "score": 70.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.10970v1/setup_schematic_highres.png",
@@ -4000,7 +4053,7 @@
       "Jeffrey G. Rau"
     ],
     "relevance": 95,
-    "score": 70.2,
+    "score": 70.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.10523v1/1_N1N2N3.png",
@@ -4031,7 +4084,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.06732",
     "relevance": 95,
-    "score": 69.9,
+    "score": 69.8,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -4056,7 +4109,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.04684",
     "relevance": 95,
-    "score": 69.7,
+    "score": 69.6,
     "journal_priority": false,
     "reason": "自旋存储；altermagnetism；预印本补充"
   },
@@ -4083,7 +4136,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 69.5,
+    "score": 69.4,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -4109,7 +4162,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.39175",
     "relevance": 95,
-    "score": 69.4,
+    "score": 69.3,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -4131,7 +4184,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 69.3,
+    "score": 69.2,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -4155,7 +4208,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.33619",
     "relevance": 95,
-    "score": 69.1,
+    "score": 68.9,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -4180,7 +4233,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.28968",
     "relevance": 95,
-    "score": 68.7,
+    "score": 68.6,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -4219,7 +4272,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 67.9,
+    "score": 67.8,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -4250,7 +4303,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.18744",
     "relevance": 95,
-    "score": 67.8,
+    "score": 67.7,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -4296,7 +4349,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 67.8,
+    "score": 67.7,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -4318,7 +4371,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 67.7,
+    "score": 67.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -4348,7 +4401,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.11745",
     "relevance": 95,
-    "score": 67.2,
+    "score": 67.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -4371,7 +4424,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 67.2,
+    "score": 67.1,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -4400,7 +4453,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.11816",
     "relevance": 95,
-    "score": 67.2,
+    "score": 67.1,
     "journal_priority": false,
     "reason": "自旋存储；altermagnetism；预印本补充"
   },
@@ -4434,7 +4487,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.09699",
     "relevance": 95,
-    "score": 67.1,
+    "score": 66.9,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -4458,7 +4511,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 66.8,
+    "score": 66.7,
     "journal_priority": false,
     "reason": "自旋存储；altermagnetism；预印本补充"
   },
@@ -4483,7 +4536,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 95,
-    "score": 66.7,
+    "score": 66.6,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -5570,9 +5623,66 @@
     "image_checked": "2026-12-03",
     "arxiv_id": "",
     "relevance": 80,
-    "score": 66.3,
+    "score": 66.2,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
+  },
+  {
+    "id": "2612.06024",
+    "title": "Spin-Split Weyl States, Multiband Anisotropic Magnetotransport, and Intrinsic Spin Hall Effect in Polar Antiferromagnetic GdGaSi",
+    "summary": "Altermagnetic quantum materials offer a fertile platform for coupling broken symmetry with nontrivial band topology and spin-dependent transport for spintronic applications. Here, single-crystal synthesis, magnetotransport measurements, and first-principles calculations establish polar tetragonal $\\mathrm{GdGaSi}$ ($I4_1md$) as an antiferromagnetic Weyl material exhibiting altermagnetic momentum-dependent spin splitting and a large intrinsic spin Hall response. Electronic structure calculations reveal inversion-symmetry-breaking spin splitting of $146\\text{ meV}$, multiple Weyl points, and nontrivial topological surface states near the Fermi level. Magnetic measurements identify successive antiferromagnetic transitions at $T_N = 16.1\\text{ K}$ and $T'_N = 15.4\\text{ K}$, nearly isotropic susceptibility ($χ_c / χ_{ab} \\approx 1$), and field-induced spin reorientations. Symmetry analysis of the AFM1 state (magnetic space group $I4_1'm'd$; spin-space group ${I}^{\\bar{1}}4_1^{1}m^{\\bar{1}}d^{\\infty_{001}m}1$) demonstrates that sublattice-exchanging operations ($4_{001}^1$, $4_{001}^3$, $m_{1\\bar{1}0}$, $m_{110}$) reverse spin splitting across symmetry-related momenta, generating alternating spin polarization and $90^\\circ$-rotated spin-split Fermi surface sheets that remain robust against spin--orbit coupling. Transport measurements reveal metallic conduction, Fermi surface anisotropy across $T_N$, and multiband nonlinear Hall transport, while Weyl and spin-split states produce spin Berry-curvature hot spots yielding an intrinsic spin Hall conductivity of $448.6\\ (\\hbar/e)\\text{ S cm}^{-1}$ at the Fermi level (up to $653\\ (\\hbar/e)\\text{ S cm}^{-1}$).",
+    "date": "2026-12-03",
+    "updated": "2026-12-03T16:33:06Z",
+    "url": "https://arxiv.org/abs/2612.06024v1",
+    "tags": [
+      "altermagnetism"
+    ],
+    "source": "arXiv · 预印本",
+    "authors": [
+      "Manikantha Panda",
+      "Prabuddha Kant Mishra",
+      "Sonali S. Pradhan",
+      "Haribrahma Singh",
+      "Rie Y. Umetsu",
+      "Ashok Kumar Ganguli",
+      "V. Kanchana",
+      "Tapas Paramanik"
+    ],
+    "relevance": 80,
+    "score": 65.9,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充",
+    "image": "https://arxiv.org/html/2612.06024v1/FigM1.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.06024"
+  },
+  {
+    "id": "2612.05660",
+    "title": "Gapless helical edge states without symmetry protection in acoustic metamaterials",
+    "summary": "Helical edge states hold great promise for topological transport, yet realizing robust gapless edge states in classical waves remains challenge due to the absence of spin-1/2 time-reversal symmetry. Recently, altermagnetic materials have provided a route to gapless helical edge states that require no symmetry protection. However, realizing such edge states remains an open problem. Here, by engineering a non-Abelian gauge field in a topological acoustic metamaterial, we propose a novel mechanism without altermagnetic order to realize gapless helical edge states beyond symmetry constraint. With increasing the phase of the SU(2) gauge field, spin-polarized valleys progressively separate, driving the transition from gapped to gapless helical edge states. We experimentally validate this mechanism by observing bulk spin-polarized valleys, gapless helical edge states, and their robustness against perturbations. Our results liberate gapless helical edge states from symmetry constraints and open new opportunities for topological acoustic applications.",
+    "date": "2026-12-03",
+    "updated": "2026-12-03T13:16:52Z",
+    "url": "https://arxiv.org/abs/2612.05660v1",
+    "tags": [
+      "altermagnetism"
+    ],
+    "source": "arXiv · 预印本",
+    "authors": [
+      "Chunbo Hua",
+      "Yejian Hu",
+      "Zhenhang Pu",
+      "Ziyi Zhang",
+      "Xiangru Chen",
+      "Jiuyang Lu",
+      "Weiyin Deng",
+      "Manzhu Ke",
+      "Zhengyou Liu"
+    ],
+    "relevance": 80,
+    "score": 65.9,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充",
+    "image_checked": "2026-12-04"
   },
   {
     "id": "10.1088/1361-6463/aea231",
@@ -5592,7 +5702,7 @@
     "image_source": "https://arxiv.org/html/2404.14315",
     "arxiv_id": "2404.14315",
     "relevance": 80,
-    "score": 65.8,
+    "score": 65.7,
     "journal_priority": false,
     "reason": "自旋存储；期刊论文"
   },
@@ -5612,13 +5722,13 @@
       "Yuntian Liu",
       "Igor Zutic"
     ],
-    "relevance": 80,
-    "score": 65.8,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2612.01188v1/FUM1.png",
     "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.01188"
+    "image_source": "https://arxiv.org/html/2612.01188",
+    "relevance": 80,
+    "score": 65.7,
+    "journal_priority": false,
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2611.40044",
@@ -5644,7 +5754,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.40044",
     "relevance": 80,
-    "score": 65.6,
+    "score": 65.4,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -5665,7 +5775,7 @@
     ],
     "image_checked": "2026-12-01",
     "relevance": 80,
-    "score": 65.6,
+    "score": 65.4,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -5690,7 +5800,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.36575",
     "relevance": 80,
-    "score": 65.2,
+    "score": 65.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -5721,9 +5831,29 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.36015",
     "relevance": 80,
-    "score": 65.2,
+    "score": 65.1,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
+  },
+  {
+    "id": "10.1088/1674-1056/ae9a6d",
+    "doi": "10.1088/1674-1056/ae9a6d",
+    "title": "Asynchronous Spin-Transfer Torque-Based Control of Soliton Structures and Dynamics in Magnetic Bilayers",
+    "summary": "Abstract \n                   We investigate the manipulation of the spatial structure and dynamical characteristics of magnetic solitons by spin-polarized currents in an exchange-coupled magnetic bilayer system composed of ferromagnetic/nonmagnetic/ferromagnetic layers. The analysis reveals that when unequal spin-polarized currents are injected into the two ferromagnetic layers, the dispersion characteristics of the system are substantially modified. Specifically, the soliton velocity is determined by the average of the two spin currents, while soliton structural features are controlled by their difference. Through numerical calculations, we identify both single-peak and multi-peak soliton profiles and systematically establish the dependence of the soliton structure on the spin currents. Based on this dependence, under time-varying spin currents, the soliton velocity can be manipulated by tuning the average current, while the soliton morphology can be independently tailored by adjusting the deviation of the currents from their average. Simultaneously, by modulating both parameters, synchronous and synergistic control over both the structural and dynamical characteristics of the soliton can be achieved. This control mechanism provides a theoretical foundation for the functional design of soliton-based memory devices and offers an important reference for future information processing technologies based on magnetic solitons.",
+    "date": "2026-08-17",
+    "url": "https://doi.org/10.1088/1674-1056/ae9a6d",
+    "journal": "Chinese Physics B",
+    "source": "Chinese Physics B",
+    "tags": [
+      "自旋存储"
+    ],
+    "authors": [],
+    "image_checked": "2026-12-03",
+    "arxiv_id": "",
+    "relevance": 80,
+    "score": 65.0,
+    "journal_priority": false,
+    "reason": "自旋存储；期刊论文"
   },
   {
     "id": "2611.34513",
@@ -5745,31 +5875,11 @@
       "Zehao Ji",
       "Qihang Liu"
     ],
-    "image_checked": "2026-11-27",
-    "relevance": 80,
-    "score": 65.1,
-    "journal_priority": false,
-    "reason": "altermagnetism；预印本补充"
-  },
-  {
-    "id": "10.1088/1674-1056/ae9a6d",
-    "doi": "10.1088/1674-1056/ae9a6d",
-    "title": "Asynchronous Spin-Transfer Torque-Based Control of Soliton Structures and Dynamics in Magnetic Bilayers",
-    "summary": "Abstract \n                   We investigate the manipulation of the spatial structure and dynamical characteristics of magnetic solitons by spin-polarized currents in an exchange-coupled magnetic bilayer system composed of ferromagnetic/nonmagnetic/ferromagnetic layers. The analysis reveals that when unequal spin-polarized currents are injected into the two ferromagnetic layers, the dispersion characteristics of the system are substantially modified. Specifically, the soliton velocity is determined by the average of the two spin currents, while soliton structural features are controlled by their difference. Through numerical calculations, we identify both single-peak and multi-peak soliton profiles and systematically establish the dependence of the soliton structure on the spin currents. Based on this dependence, under time-varying spin currents, the soliton velocity can be manipulated by tuning the average current, while the soliton morphology can be independently tailored by adjusting the deviation of the currents from their average. Simultaneously, by modulating both parameters, synchronous and synergistic control over both the structural and dynamical characteristics of the soliton can be achieved. This control mechanism provides a theoretical foundation for the functional design of soliton-based memory devices and offers an important reference for future information processing technologies based on magnetic solitons.",
-    "date": "2026-08-17",
-    "url": "https://doi.org/10.1088/1674-1056/ae9a6d",
-    "journal": "Chinese Physics B",
-    "source": "Chinese Physics B",
-    "tags": [
-      "自旋存储"
-    ],
-    "authors": [],
-    "image_checked": "2026-12-03",
-    "arxiv_id": "",
+    "image_checked": "2026-12-04",
     "relevance": 80,
     "score": 65.0,
     "journal_priority": false,
-    "reason": "自旋存储；期刊论文"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2611.33544",
@@ -5794,7 +5904,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.33544",
     "relevance": 80,
-    "score": 65.0,
+    "score": 64.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -5827,7 +5937,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 64.9,
+    "score": 64.8,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -5854,7 +5964,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.28593",
     "relevance": 80,
-    "score": 64.7,
+    "score": 64.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -5880,7 +5990,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.27763",
     "relevance": 80,
-    "score": 64.6,
+    "score": 64.4,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -5903,7 +6013,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.27747",
     "relevance": 80,
-    "score": 64.6,
+    "score": 64.4,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -5934,7 +6044,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.25546",
     "relevance": 80,
-    "score": 64.4,
+    "score": 64.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -5952,9 +6062,9 @@
     "authors": [
       "Masataka Kakoi"
     ],
-    "image_checked": "2026-11-27",
+    "image_checked": "2026-12-04",
     "relevance": 80,
-    "score": 64.3,
+    "score": 64.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -5978,7 +6088,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.24045",
     "relevance": 80,
-    "score": 64.3,
+    "score": 64.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6003,7 +6113,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 64.2,
+    "score": 64.1,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6033,7 +6143,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.22460",
     "relevance": 80,
-    "score": 64.2,
+    "score": 64.1,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6056,7 +6166,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.23390",
     "relevance": 80,
-    "score": 64.2,
+    "score": 64.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -6082,7 +6192,7 @@
     ],
     "image_checked": "2026-12-01",
     "relevance": 80,
-    "score": 64.1,
+    "score": 64.0,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6110,7 +6220,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.20123",
     "relevance": 80,
-    "score": 64.0,
+    "score": 63.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6139,7 +6249,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.20035",
     "relevance": 80,
-    "score": 64.0,
+    "score": 63.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6164,9 +6274,9 @@
       "Stephan Winnerl",
       "Jürgen Lindner"
     ],
-    "image_checked": "2026-11-27",
+    "image_checked": "2026-12-04",
     "relevance": 80,
-    "score": 63.7,
+    "score": 63.6,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6193,7 +6303,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.15305",
     "relevance": 80,
-    "score": 63.6,
+    "score": 63.4,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6217,7 +6327,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.14982",
     "relevance": 80,
-    "score": 63.6,
+    "score": 63.4,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6242,7 +6352,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.14155",
     "relevance": 80,
-    "score": 63.4,
+    "score": 63.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6274,7 +6384,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 63.4,
+    "score": 63.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6297,7 +6407,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.18731",
     "relevance": 80,
-    "score": 63.4,
+    "score": 63.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6323,7 +6433,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.11077",
     "relevance": 80,
-    "score": 63.2,
+    "score": 63.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6346,7 +6456,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.08986",
     "relevance": 80,
-    "score": 63.0,
+    "score": 62.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6377,7 +6487,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.08405",
     "relevance": 80,
-    "score": 62.9,
+    "score": 62.8,
     "journal_priority": false,
     "reason": "自旋存储；AI for spintronics；预印本补充"
   },
@@ -6402,7 +6512,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.08738",
     "relevance": 80,
-    "score": 62.9,
+    "score": 62.8,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6427,7 +6537,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.08715",
     "relevance": 80,
-    "score": 62.9,
+    "score": 62.8,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6452,7 +6562,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 62.7,
+    "score": 62.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6485,7 +6595,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.04333",
     "relevance": 80,
-    "score": 62.7,
+    "score": 62.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6511,7 +6621,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.02567",
     "relevance": 80,
-    "score": 62.6,
+    "score": 62.4,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6534,7 +6644,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.04050",
     "relevance": 80,
-    "score": 62.6,
+    "score": 62.4,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6558,7 +6668,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.00655",
     "relevance": 80,
-    "score": 62.3,
+    "score": 62.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6586,7 +6696,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2611.00299",
     "relevance": 80,
-    "score": 62.2,
+    "score": 62.1,
     "journal_priority": false,
     "reason": "AI for spintronics；预印本补充"
   },
@@ -6617,7 +6727,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 62.1,
+    "score": 62.0,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6645,7 +6755,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.39749",
     "relevance": 80,
-    "score": 62.1,
+    "score": 62.0,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6668,7 +6778,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 62.1,
+    "score": 62.0,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6695,7 +6805,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.39604",
     "relevance": 80,
-    "score": 62.1,
+    "score": 62.0,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6728,7 +6838,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.40850",
     "relevance": 80,
-    "score": 62.1,
+    "score": 62.0,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6750,7 +6860,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 62.1,
+    "score": 62.0,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6778,7 +6888,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 62.0,
+    "score": 61.9,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6799,7 +6909,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 61.8,
+    "score": 61.7,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -6823,7 +6933,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.34794",
     "relevance": 80,
-    "score": 61.8,
+    "score": 61.7,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6861,7 +6971,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.34624",
     "relevance": 80,
-    "score": 61.7,
+    "score": 61.6,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6885,7 +6995,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.34295",
     "relevance": 80,
-    "score": 61.7,
+    "score": 61.6,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -6910,7 +7020,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.30733",
     "relevance": 80,
-    "score": 61.3,
+    "score": 61.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6933,7 +7043,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.29341",
     "relevance": 80,
-    "score": 61.2,
+    "score": 61.1,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6958,7 +7068,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.28024",
     "relevance": 80,
-    "score": 61.1,
+    "score": 61.0,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -6982,7 +7092,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.26293",
     "relevance": 80,
-    "score": 61.0,
+    "score": 60.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -7005,7 +7115,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.26163",
     "relevance": 80,
-    "score": 61.0,
+    "score": 60.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -7031,7 +7141,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.25186",
     "relevance": 80,
-    "score": 60.9,
+    "score": 60.8,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -7059,7 +7169,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.23132",
     "relevance": 80,
-    "score": 60.7,
+    "score": 60.6,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7084,7 +7194,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.21854",
     "relevance": 80,
-    "score": 60.6,
+    "score": 60.4,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -7111,7 +7221,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.21580",
     "relevance": 80,
-    "score": 60.6,
+    "score": 60.4,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -7142,7 +7252,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.20383",
     "relevance": 80,
-    "score": 60.4,
+    "score": 60.3,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -7169,7 +7279,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.18800",
     "relevance": 80,
-    "score": 60.3,
+    "score": 60.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -7199,7 +7309,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.17535",
     "relevance": 80,
-    "score": 60.3,
+    "score": 60.2,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -7223,7 +7333,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.16676",
     "relevance": 80,
-    "score": 60.2,
+    "score": 60.1,
     "journal_priority": false,
     "reason": "Kagome 反铁磁；预印本补充"
   },
@@ -7250,7 +7360,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.15945",
     "relevance": 80,
-    "score": 60.1,
+    "score": 60.0,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -7277,7 +7387,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.14668",
     "relevance": 80,
-    "score": 60.0,
+    "score": 59.9,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充"
   },
@@ -7299,7 +7409,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 59.9,
+    "score": 59.8,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7324,7 +7434,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 59.8,
+    "score": 59.7,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7350,7 +7460,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 59.8,
+    "score": 59.7,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7374,7 +7484,7 @@
       "Wen-Li Yang"
     ],
     "relevance": 80,
-    "score": 59.8,
+    "score": 59.7,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.11807v2/figure1.png",
@@ -7418,7 +7528,7 @@
       "Lukáš Nádvorník"
     ],
     "relevance": 80,
-    "score": 59.8,
+    "score": 59.7,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image_checked": "2026-12-03"
@@ -7449,7 +7559,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.09917",
     "relevance": 80,
-    "score": 59.7,
+    "score": 59.6,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7471,7 +7581,7 @@
       "Oleg V. Yazyev"
     ],
     "relevance": 80,
-    "score": 59.7,
+    "score": 59.6,
     "journal_priority": false,
     "reason": "altermagnetism；预印本补充",
     "image": "https://arxiv.org/html/2610.10412v1/kv2se2o_modes_wide.png",
@@ -7498,7 +7608,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 59.6,
+    "score": 59.4,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7523,7 +7633,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2610.04248",
     "relevance": 80,
-    "score": 59.2,
+    "score": 59.1,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7555,7 +7665,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.32121",
     "relevance": 80,
-    "score": 58.4,
+    "score": 58.3,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7585,7 +7695,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.31950",
     "relevance": 80,
-    "score": 58.3,
+    "score": 58.2,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7615,7 +7725,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 58.2,
+    "score": 58.1,
     "journal_priority": false,
     "reason": "自旋存储；altermagnetism；预印本补充"
   },
@@ -7639,7 +7749,7 @@
     ],
     "image_checked": "2026-12-03",
     "relevance": 80,
-    "score": 58.1,
+    "score": 58.0,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7662,7 +7772,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.25955",
     "relevance": 80,
-    "score": 58.0,
+    "score": 57.9,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7687,7 +7797,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.23129",
     "relevance": 80,
-    "score": 57.7,
+    "score": 57.6,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7710,7 +7820,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.21669",
     "relevance": 80,
-    "score": 57.6,
+    "score": 57.4,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7737,7 +7847,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.15619",
     "relevance": 80,
-    "score": 57.1,
+    "score": 57.0,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -7775,7 +7885,7 @@
     "image_label": "arXiv 论文插图",
     "image_source": "https://arxiv.org/html/2609.11015",
     "relevance": 80,
-    "score": 56.7,
+    "score": 56.6,
     "journal_priority": false,
     "reason": "自旋存储；预印本补充"
   },
@@ -9131,6 +9241,70 @@
     "reason": "AI for spintronics；预印本补充"
   },
   {
+    "id": "10.1103/9vy6-cs4t",
+    "doi": "10.1103/9vy6-cs4t",
+    "title": "Topologically Protected Surface Altermagnetism on Antiferromagnets",
+    "summary": "",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1103/9vy6-cs4t",
+    "journal": "Physical Review Letters",
+    "source": "Physical Review Letters",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 30.0,
+    "journal_priority": true,
+    "reason": "；重点关注期刊"
+  },
+  {
+    "id": "10.1038/s44306-026-00168-6",
+    "doi": "10.1038/s44306-026-00168-6",
+    "title": "Electrical detection of the spin planar Hall effect via unidirectional magnetoresistance",
+    "summary": "Abstract \n                   The spin planar Hall effect (SPHE) in a ferromagnet generates a spin current whose flow direction and spin polarization are both determined by the magnetization, offering polarization symmetries beyond the conventional spin Hall effect. However, its detection has relied on spin-torque ferromagnetic resonance, restricting experiments to materials with small magnetic anisotropy. Here we detect SPHE electrically using unidirectional magnetoresistance (UMR), which requires no resonance condition and operates at arbitrary magnetic-field strength. In Co/NiFe heterostructures, we observe a nonlinear magnetoresistance whose characteristic angular dependence reflects the SPHE-induced spin current and whose polarity reverses upon inversion of the layer stacking, providing evidence for spin-current injection from the NiFe layer. Analysis of the NiFe thickness dependence with a drift-diffusion model yields an effective charge-to-spin conversion efficiency of 0.23 ± 0.07, of the same order of magnitude as the spin Hall angle of Pt, establishing SPHE as an efficient spin-current source with magnetization-controlled polarization.",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1038/s44306-026-00168-6",
+    "journal": "npj Spintronics",
+    "source": "npj Spintronics",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 30.0,
+    "journal_priority": true,
+    "reason": "；重点关注期刊"
+  },
+  {
+    "id": "10.1038/s41567-026-03498-8",
+    "doi": "10.1038/s41567-026-03498-8",
+    "title": "Local spectroscopy of loop current order in a kagome metal",
+    "summary": "",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1038/s41567-026-03498-8",
+    "journal": "Nature Physics",
+    "source": "Nature Physics",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 30.0,
+    "journal_priority": true,
+    "reason": "；重点关注期刊"
+  },
+  {
+    "id": "10.1126/science.aeh7972",
+    "doi": "10.1126/science.aeh7972",
+    "title": "The persistence of memory in health AI",
+    "summary": "Will data be proprietary or be shared assets in a patient-centered engine for a learning health system?",
+    "date": "2026-12-03",
+    "url": "https://doi.org/10.1126/science.aeh7972",
+    "journal": "Science",
+    "source": "Science",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 29.9,
+    "journal_priority": true,
+    "reason": "；重点关注期刊"
+  },
+  {
     "id": "10.1038/s41586-026-11447-x",
     "doi": "10.1038/s41586-026-11447-x",
     "title": "Author Correction: Virus reactivation in acute and long COVID-19",
@@ -9142,7 +9316,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 29.9,
+    "score": 29.8,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9158,7 +9332,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 29.7,
+    "score": 29.6,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9174,7 +9348,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 29.7,
+    "score": 29.6,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9190,7 +9364,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 29.1,
+    "score": 29.0,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9206,7 +9380,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 28.4,
+    "score": 28.3,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9222,7 +9396,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 28.4,
+    "score": 28.3,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9238,7 +9412,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 28.2,
+    "score": 28.1,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9254,7 +9428,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 27.8,
+    "score": 27.7,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9270,7 +9444,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 27.8,
+    "score": 27.7,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9286,7 +9460,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 27.7,
+    "score": 27.6,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9302,7 +9476,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 27.6,
+    "score": 27.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9318,7 +9492,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 27.6,
+    "score": 27.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9334,7 +9508,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 27.0,
+    "score": 26.9,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9350,7 +9524,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.9,
+    "score": 26.8,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9366,7 +9540,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.9,
+    "score": 26.8,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9382,7 +9556,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.9,
+    "score": 26.8,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9398,7 +9572,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.8,
+    "score": 26.7,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9414,7 +9588,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.8,
+    "score": 26.7,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9430,7 +9604,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.7,
+    "score": 26.6,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9446,7 +9620,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.2,
+    "score": 26.1,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9462,7 +9636,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.1,
+    "score": 26.0,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9478,7 +9652,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.1,
+    "score": 26.0,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9494,7 +9668,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.0,
+    "score": 25.9,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9510,7 +9684,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.0,
+    "score": 25.9,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9526,7 +9700,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.0,
+    "score": 25.9,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9542,7 +9716,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.0,
+    "score": 25.9,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9558,7 +9732,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 26.0,
+    "score": 25.9,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9574,7 +9748,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.8,
+    "score": 25.7,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9590,7 +9764,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.8,
+    "score": 25.7,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9603,22 +9777,6 @@
     "url": "https://doi.org/10.1038/s41567-026-03509-8",
     "journal": "Nature Physics",
     "source": "Nature Physics",
-    "tags": [],
-    "authors": [],
-    "relevance": 0,
-    "score": 25.4,
-    "journal_priority": true,
-    "reason": "；重点关注期刊"
-  },
-  {
-    "id": "10.1103/9vy6-cs4t",
-    "doi": "10.1103/9vy6-cs4t",
-    "title": "Topologically protected surface altermagnetism on antiferromagnets",
-    "summary": "",
-    "date": "2026-10-22",
-    "url": "https://doi.org/10.1103/9vy6-cs4t",
-    "journal": "Physical Review Letters",
-    "source": "Physical Review Letters",
     "tags": [],
     "authors": [],
     "relevance": 0,
@@ -9638,7 +9796,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.3,
+    "score": 25.2,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9654,7 +9812,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.3,
+    "score": 25.2,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9670,7 +9828,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.3,
+    "score": 25.2,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9686,7 +9844,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.2,
+    "score": 25.1,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9702,7 +9860,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.2,
+    "score": 25.1,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9718,7 +9876,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.2,
+    "score": 25.1,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9734,7 +9892,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.2,
+    "score": 25.1,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9750,7 +9908,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 25.0,
+    "score": 24.9,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9766,7 +9924,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.7,
+    "score": 24.6,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9782,7 +9940,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.6,
+    "score": 24.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9798,7 +9956,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.6,
+    "score": 24.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9814,7 +9972,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.6,
+    "score": 24.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9830,7 +9988,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.6,
+    "score": 24.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9846,7 +10004,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.6,
+    "score": 24.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9862,7 +10020,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.4,
+    "score": 24.3,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9878,7 +10036,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.4,
+    "score": 24.3,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9894,7 +10052,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.4,
+    "score": 24.3,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9910,7 +10068,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.4,
+    "score": 24.3,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9926,7 +10084,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 24.3,
+    "score": 24.2,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9942,7 +10100,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 23.8,
+    "score": 23.7,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9958,7 +10116,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 23.8,
+    "score": 23.7,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9974,7 +10132,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 23.7,
+    "score": 23.6,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -9990,7 +10148,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 23.7,
+    "score": 23.6,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10006,7 +10164,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 23.6,
+    "score": 23.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10022,7 +10180,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 23.1,
+    "score": 23.0,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10038,7 +10196,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 22.9,
+    "score": 22.8,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10054,7 +10212,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 22.3,
+    "score": 22.2,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10070,7 +10228,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 22.2,
+    "score": 22.1,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10086,7 +10244,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 22.2,
+    "score": 22.1,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10102,7 +10260,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 22.2,
+    "score": 22.1,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10118,7 +10276,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 22.1,
+    "score": 22.0,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10134,7 +10292,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 21.3,
+    "score": 21.2,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10150,7 +10308,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 21.3,
+    "score": 21.2,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10166,7 +10324,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 21.3,
+    "score": 21.2,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10182,7 +10340,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 20.8,
+    "score": 20.7,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10198,7 +10356,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 20.7,
+    "score": 20.6,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10214,7 +10372,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 20.7,
+    "score": 20.6,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10230,7 +10388,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 20.6,
+    "score": 20.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10246,7 +10404,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 20.6,
+    "score": 20.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10262,7 +10420,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 20.6,
+    "score": 20.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10278,7 +10436,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 20.6,
+    "score": 20.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10294,7 +10452,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 20.6,
+    "score": 20.4,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10310,7 +10468,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 20.4,
+    "score": 20.3,
     "journal_priority": true,
     "reason": "；重点关注期刊"
   },
@@ -10710,7 +10868,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 19.0,
+    "score": 18.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10726,7 +10884,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 19.0,
+    "score": 18.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10742,7 +10900,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.9,
+    "score": 18.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10758,7 +10916,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.9,
+    "score": 18.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10774,7 +10932,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.9,
+    "score": 18.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10790,7 +10948,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10806,7 +10964,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10822,7 +10980,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10838,7 +10996,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10854,7 +11012,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10870,7 +11028,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10886,7 +11044,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10902,7 +11060,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10918,7 +11076,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10934,7 +11092,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10950,7 +11108,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10966,7 +11124,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10982,7 +11140,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -10998,7 +11156,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11014,7 +11172,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11030,7 +11188,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11046,7 +11204,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11062,7 +11220,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11078,7 +11236,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11094,7 +11252,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11110,7 +11268,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11126,7 +11284,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11142,7 +11300,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11158,7 +11316,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11174,7 +11332,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11190,7 +11348,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11206,7 +11364,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11222,7 +11380,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11238,7 +11396,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11254,7 +11412,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11270,7 +11428,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11286,7 +11444,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11302,7 +11460,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11318,7 +11476,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11334,7 +11492,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11350,7 +11508,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11366,7 +11524,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11382,7 +11540,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11398,7 +11556,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11414,7 +11572,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11430,7 +11588,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11446,7 +11604,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11462,7 +11620,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11478,7 +11636,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11494,7 +11652,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11510,7 +11668,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11526,7 +11684,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11542,7 +11700,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11558,7 +11716,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11574,7 +11732,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11590,7 +11748,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11606,7 +11764,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11622,7 +11780,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11638,7 +11796,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11654,7 +11812,39 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.8,
+    "score": 18.7,
+    "journal_priority": false,
+    "reason": "；期刊论文"
+  },
+  {
+    "id": "10.1016/j.mlwa.2026.101070",
+    "doi": "10.1016/j.mlwa.2026.101070",
+    "title": "Meta-learning to address data shift in time series classification",
+    "summary": "",
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.mlwa.2026.101070",
+    "journal": "Machine Learning with Applications",
+    "source": "Machine Learning with Applications",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 18.7,
+    "journal_priority": false,
+    "reason": "；期刊论文"
+  },
+  {
+    "id": "10.1016/j.ceramint.2026.155863",
+    "doi": "10.1016/j.ceramint.2026.155863",
+    "title": "Magnetic Tunnel Junctions and 2D Spintronic Sensors: Materials, Fabrication Strategies, and Emerging Applications",
+    "summary": "",
+    "date": "2026-12-01",
+    "url": "https://doi.org/10.1016/j.ceramint.2026.155863",
+    "journal": "Ceramics International",
+    "source": "Ceramics International",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 18.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11670,7 +11860,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.7,
+    "score": 18.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11686,7 +11876,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.7,
+    "score": 18.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11702,7 +11892,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.7,
+    "score": 18.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11718,7 +11908,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.7,
+    "score": 18.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11734,7 +11924,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.7,
+    "score": 18.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11750,7 +11940,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.6,
+    "score": 18.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11766,7 +11956,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.6,
+    "score": 18.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11782,7 +11972,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.4,
+    "score": 18.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11798,7 +11988,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.4,
+    "score": 18.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11814,7 +12004,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.3,
+    "score": 18.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11830,7 +12020,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.3,
+    "score": 18.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11846,7 +12036,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.3,
+    "score": 18.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11862,7 +12052,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.2,
+    "score": 18.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11878,7 +12068,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.2,
+    "score": 18.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11894,7 +12084,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.1,
+    "score": 18.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11910,7 +12100,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.1,
+    "score": 18.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11926,7 +12116,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.0,
+    "score": 17.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11942,7 +12132,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.0,
+    "score": 17.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11958,7 +12148,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.0,
+    "score": 17.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11974,7 +12164,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.0,
+    "score": 17.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -11990,7 +12180,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.0,
+    "score": 17.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12006,7 +12196,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.0,
+    "score": 17.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12022,7 +12212,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.0,
+    "score": 17.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12038,7 +12228,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 18.0,
+    "score": 17.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12054,7 +12244,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.9,
+    "score": 17.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12070,7 +12260,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.9,
+    "score": 17.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12086,7 +12276,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.9,
+    "score": 17.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12102,7 +12292,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.7,
+    "score": 17.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12118,7 +12308,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.6,
+    "score": 17.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12134,7 +12324,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.6,
+    "score": 17.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12150,7 +12340,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.6,
+    "score": 17.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12166,7 +12356,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.4,
+    "score": 17.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12182,7 +12372,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.4,
+    "score": 17.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12198,7 +12388,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.4,
+    "score": 17.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12214,7 +12404,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.4,
+    "score": 17.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12230,7 +12420,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.4,
+    "score": 17.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12246,7 +12436,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.3,
+    "score": 17.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12262,7 +12452,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.3,
+    "score": 17.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12278,7 +12468,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.2,
+    "score": 17.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12294,7 +12484,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.2,
+    "score": 17.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12310,7 +12500,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.1,
+    "score": 17.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12326,7 +12516,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.1,
+    "score": 17.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12342,7 +12532,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.1,
+    "score": 17.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12358,7 +12548,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.1,
+    "score": 17.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12374,7 +12564,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 17.0,
+    "score": 16.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12390,7 +12580,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.9,
+    "score": 16.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12406,7 +12596,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.8,
+    "score": 16.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12422,7 +12612,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.8,
+    "score": 16.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12438,7 +12628,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.7,
+    "score": 16.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12454,7 +12644,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.7,
+    "score": 16.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12470,7 +12660,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.7,
+    "score": 16.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12486,7 +12676,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.7,
+    "score": 16.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12502,7 +12692,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.6,
+    "score": 16.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12518,7 +12708,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.6,
+    "score": 16.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12534,7 +12724,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.6,
+    "score": 16.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12550,7 +12740,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.4,
+    "score": 16.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12566,7 +12756,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.4,
+    "score": 16.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12582,7 +12772,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.4,
+    "score": 16.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12598,7 +12788,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.4,
+    "score": 16.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12614,7 +12804,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.4,
+    "score": 16.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12630,7 +12820,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.4,
+    "score": 16.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12646,7 +12836,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.4,
+    "score": 16.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12662,7 +12852,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.0,
+    "score": 15.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12678,7 +12868,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 16.0,
+    "score": 15.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12694,7 +12884,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.9,
+    "score": 15.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12710,7 +12900,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.8,
+    "score": 15.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12726,7 +12916,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.8,
+    "score": 15.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12742,7 +12932,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.8,
+    "score": 15.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12758,7 +12948,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.8,
+    "score": 15.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12774,7 +12964,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.8,
+    "score": 15.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12790,7 +12980,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.8,
+    "score": 15.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12806,7 +12996,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.8,
+    "score": 15.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12822,7 +13012,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.8,
+    "score": 15.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12838,7 +13028,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.7,
+    "score": 15.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12854,7 +13044,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.7,
+    "score": 15.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12870,7 +13060,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.6,
+    "score": 15.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12886,7 +13076,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.6,
+    "score": 15.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12902,7 +13092,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.6,
+    "score": 15.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12918,7 +13108,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.6,
+    "score": 15.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12934,7 +13124,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.6,
+    "score": 15.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12950,7 +13140,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.6,
+    "score": 15.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12966,7 +13156,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.6,
+    "score": 15.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12982,7 +13172,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.6,
+    "score": 15.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -12998,7 +13188,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13014,7 +13204,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13030,7 +13220,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13046,7 +13236,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13062,7 +13252,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13078,7 +13268,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13094,7 +13284,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13110,7 +13300,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13126,7 +13316,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13142,7 +13332,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13158,7 +13348,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13174,7 +13364,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13190,7 +13380,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13206,7 +13396,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13222,7 +13412,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13238,7 +13428,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13254,7 +13444,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13270,7 +13460,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13286,7 +13476,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13302,7 +13492,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13318,7 +13508,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13334,7 +13524,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13350,7 +13540,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13366,7 +13556,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13382,7 +13572,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13398,7 +13588,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13414,7 +13604,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13430,7 +13620,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13446,7 +13636,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13462,7 +13652,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13478,7 +13668,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13494,7 +13684,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13510,7 +13700,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.4,
+    "score": 15.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13526,7 +13716,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.3,
+    "score": 15.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13542,7 +13732,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.3,
+    "score": 15.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13558,7 +13748,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.3,
+    "score": 15.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13574,7 +13764,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.3,
+    "score": 15.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13590,7 +13780,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.3,
+    "score": 15.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13606,7 +13796,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.3,
+    "score": 15.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13622,7 +13812,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.2,
+    "score": 15.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13638,7 +13828,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.1,
+    "score": 15.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13654,7 +13844,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.1,
+    "score": 15.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13670,7 +13860,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 15.1,
+    "score": 15.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13686,7 +13876,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.9,
+    "score": 14.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13702,7 +13892,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.9,
+    "score": 14.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13718,7 +13908,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.8,
+    "score": 14.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13734,7 +13924,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.4,
+    "score": 14.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13750,7 +13940,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.4,
+    "score": 14.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13766,7 +13956,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.4,
+    "score": 14.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13782,7 +13972,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.3,
+    "score": 14.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13798,7 +13988,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.3,
+    "score": 14.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13814,7 +14004,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.2,
+    "score": 14.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13830,7 +14020,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.2,
+    "score": 14.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13846,7 +14036,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.1,
+    "score": 14.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13862,7 +14052,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.1,
+    "score": 14.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13878,7 +14068,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.1,
+    "score": 14.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13894,7 +14084,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.0,
+    "score": 13.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13910,7 +14100,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.0,
+    "score": 13.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13926,7 +14116,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.0,
+    "score": 13.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13942,7 +14132,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.0,
+    "score": 13.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13958,7 +14148,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 14.0,
+    "score": 13.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13974,7 +14164,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.9,
+    "score": 13.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -13990,7 +14180,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.9,
+    "score": 13.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14006,7 +14196,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.9,
+    "score": 13.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14022,7 +14212,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.9,
+    "score": 13.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14038,7 +14228,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.9,
+    "score": 13.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14054,7 +14244,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.7,
+    "score": 13.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14070,7 +14260,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.7,
+    "score": 13.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14086,7 +14276,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.6,
+    "score": 13.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14102,7 +14292,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.4,
+    "score": 13.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14118,7 +14308,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.4,
+    "score": 13.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14134,7 +14324,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.4,
+    "score": 13.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14150,7 +14340,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.4,
+    "score": 13.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14166,7 +14356,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.4,
+    "score": 13.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14182,7 +14372,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.3,
+    "score": 13.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14198,7 +14388,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.2,
+    "score": 13.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14214,7 +14404,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.1,
+    "score": 13.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14230,7 +14420,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.0,
+    "score": 12.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14246,7 +14436,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 13.0,
+    "score": 12.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14262,7 +14452,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.9,
+    "score": 12.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14278,7 +14468,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.8,
+    "score": 12.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14294,7 +14484,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.7,
+    "score": 12.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14310,7 +14500,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.7,
+    "score": 12.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14326,7 +14516,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.7,
+    "score": 12.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14342,7 +14532,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.4,
+    "score": 12.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14358,7 +14548,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.4,
+    "score": 12.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14374,7 +14564,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.4,
+    "score": 12.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14390,7 +14580,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.4,
+    "score": 12.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14406,7 +14596,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.1,
+    "score": 12.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14422,7 +14612,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.1,
+    "score": 12.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14438,7 +14628,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14454,7 +14644,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14470,7 +14660,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14486,7 +14676,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14502,7 +14692,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14518,7 +14708,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14534,7 +14724,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14550,7 +14740,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14566,7 +14756,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14582,7 +14772,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14598,7 +14788,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14614,7 +14804,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14630,7 +14820,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14646,7 +14836,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14662,7 +14852,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14678,7 +14868,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14694,7 +14884,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14710,7 +14900,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14726,7 +14916,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14742,7 +14932,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14758,7 +14948,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14774,7 +14964,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14790,7 +14980,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14806,7 +14996,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14822,7 +15012,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14838,7 +15028,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14854,7 +15044,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14870,7 +15060,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14886,7 +15076,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 12.0,
+    "score": 11.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14902,7 +15092,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.9,
+    "score": 11.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14918,7 +15108,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.9,
+    "score": 11.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14934,7 +15124,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.9,
+    "score": 11.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14950,7 +15140,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.9,
+    "score": 11.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14966,7 +15156,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.9,
+    "score": 11.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14982,7 +15172,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.9,
+    "score": 11.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -14998,7 +15188,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.9,
+    "score": 11.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15014,7 +15204,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.8,
+    "score": 11.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15030,7 +15220,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.8,
+    "score": 11.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15046,7 +15236,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.8,
+    "score": 11.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15062,7 +15252,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.8,
+    "score": 11.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15078,7 +15268,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.8,
+    "score": 11.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15094,7 +15284,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.7,
+    "score": 11.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15110,7 +15300,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.7,
+    "score": 11.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15126,7 +15316,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.7,
+    "score": 11.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15142,7 +15332,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.4,
+    "score": 11.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15158,7 +15348,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.3,
+    "score": 11.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15174,7 +15364,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.3,
+    "score": 11.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15190,7 +15380,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.2,
+    "score": 11.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15206,7 +15396,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.1,
+    "score": 11.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15222,7 +15412,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.1,
+    "score": 11.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15238,7 +15428,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.1,
+    "score": 11.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15254,7 +15444,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.1,
+    "score": 11.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15270,7 +15460,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.0,
+    "score": 10.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15286,7 +15476,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.0,
+    "score": 10.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15302,7 +15492,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 11.0,
+    "score": 10.9,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15318,7 +15508,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.9,
+    "score": 10.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15334,7 +15524,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.9,
+    "score": 10.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15350,7 +15540,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.9,
+    "score": 10.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15366,7 +15556,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.8,
+    "score": 10.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15382,7 +15572,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.7,
+    "score": 10.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15398,7 +15588,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.4,
+    "score": 10.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15414,7 +15604,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.4,
+    "score": 10.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15430,7 +15620,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.3,
+    "score": 10.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15446,7 +15636,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.3,
+    "score": 10.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15462,7 +15652,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.3,
+    "score": 10.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15478,7 +15668,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.2,
+    "score": 10.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15494,7 +15684,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.2,
+    "score": 10.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15510,7 +15700,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 10.2,
+    "score": 10.1,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15526,7 +15716,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.9,
+    "score": 9.8,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15542,7 +15732,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.8,
+    "score": 9.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15558,7 +15748,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.8,
+    "score": 9.7,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15574,7 +15764,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.7,
+    "score": 9.6,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15590,7 +15780,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.6,
+    "score": 9.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15606,7 +15796,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.6,
+    "score": 9.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15622,7 +15812,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.6,
+    "score": 9.4,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15638,7 +15828,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.4,
+    "score": 9.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15654,7 +15844,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.4,
+    "score": 9.3,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15670,7 +15860,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.3,
+    "score": 9.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15686,7 +15876,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.3,
+    "score": 9.2,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -15713,7 +15903,7 @@
       "Miaofang Chi"
     ],
     "relevance": 0,
-    "score": 9.3,
+    "score": 9.2,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
@@ -15729,7 +15919,7 @@
     "tags": [],
     "authors": [],
     "relevance": 0,
-    "score": 9.1,
+    "score": 9.0,
     "journal_priority": false,
     "reason": "；期刊论文"
   },
@@ -16916,7 +17106,7 @@
       "Gakuto Ogiwara"
     ],
     "relevance": 0,
-    "score": 8.6,
+    "score": 8.4,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
@@ -16935,7 +17125,7 @@
       "Branislav K. Nikolic"
     ],
     "relevance": 0,
-    "score": 8.4,
+    "score": 8.3,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
@@ -16956,7 +17146,7 @@
       "Aldo H. Romero"
     ],
     "relevance": 0,
-    "score": 7.8,
+    "score": 7.7,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
@@ -16976,7 +17166,7 @@
       "Jean-Pierre Bucher"
     ],
     "relevance": 0,
-    "score": 6.9,
+    "score": 6.8,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
@@ -16993,7 +17183,7 @@
       "Ya-Hui Zhang"
     ],
     "relevance": 0,
-    "score": 6.1,
+    "score": 6.0,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
@@ -17011,7 +17201,7 @@
       "Tarun Kanti Ghosh"
     ],
     "relevance": 0,
-    "score": 4.3,
+    "score": 4.2,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
@@ -17046,7 +17236,7 @@
       "Ming Liu"
     ],
     "relevance": 0,
-    "score": 3.9,
+    "score": 3.8,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
@@ -17065,7 +17255,7 @@
       "Yingying Wu"
     ],
     "relevance": 0,
-    "score": 2.7,
+    "score": 2.6,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
@@ -17092,7 +17282,7 @@
       "Yijie Shen"
     ],
     "relevance": 0,
-    "score": 0.2,
+    "score": 0.1,
     "journal_priority": false,
     "reason": "；预印本补充"
   },
