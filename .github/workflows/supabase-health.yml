@@ -1,0 +1,34 @@
+name: Check Supabase availability
+on:
+  schedule:
+    # 北京时间 07:23、15:23、23:23
+    - cron: '23 7,15,23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/supabase-health.yml
+
+permissions: {}
+
+jobs:
+  check-database:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      SUPABASE_URL: 'https://cimiaslbxvmasfhwypqv.supabase.co'
+      # Public client key with no access to private reading records.
+      SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_-ioP5_ay9BbgeFWyz2UJjQ_n7gt1U8r'
+    steps:
+      - name: Check the database API
+        shell: bash
+        run: |
+          result="$(curl --silent --show-error --fail --retry 2 --retry-delay 3 \
+            --connect-timeout 10 --max-time 15 \
+            --header "apikey: $SUPABASE_PUBLISHABLE_KEY" \
+            "$SUPABASE_URL/rest/v1/rpc/research_daily_health")"
+          if [[ "$result" != true ]]; then
+            echo "::error::Unexpected response from the Supabase database check."
+            exit 1
+          fi
+          echo "Supabase database API is reachable."
