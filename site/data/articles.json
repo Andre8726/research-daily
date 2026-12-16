@@ -1,5 +1,26 @@
 [
   {
+    "id": "10.1038/s41586-026-11382-x",
+    "doi": "10.1038/s41586-026-11382-x",
+    "title": "Evidence for quadruple spin-texture locking in a 2D d-wave altermagnet",
+    "summary": "",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1038/s41586-026-11382-x",
+    "journal": "Nature",
+    "source": "Nature",
+    "tags": [
+      "altermagnetism"
+    ],
+    "authors": [],
+    "relevance": 95,
+    "score": 96.5,
+    "journal_priority": true,
+    "reason": "altermagnetism；重点关注期刊",
+    "image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-11382-x/MediaObjects/41586_2026_11382_Fig1_HTML.png",
+    "image_label": "出版商文章预览",
+    "image_source": "https://doi.org/10.1038/s41586-026-11382-x"
+  },
+  {
     "id": "10.1126/science.adv3196",
     "doi": "10.1126/science.adv3196",
     "title": "Chiral altermagnon in MnTe",
@@ -296,14 +317,14 @@
       "自旋存储"
     ],
     "authors": [],
+    "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs10948-026-07280-y/MediaObjects/10948_2026_7280_Fig1_HTML.png",
+    "image_label": "出版商文章预览",
+    "image_source": "https://doi.org/10.1007/s10948-026-07280-y",
+    "arxiv_id": "",
     "relevance": 95,
     "score": 85.4,
     "journal_priority": false,
-    "reason": "自旋存储；期刊论文",
-    "arxiv_id": "",
-    "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1007%2Fs10948-026-07280-y/MediaObjects/10948_2026_7280_Fig1_HTML.png",
-    "image_label": "出版商文章预览",
-    "image_source": "https://doi.org/10.1007/s10948-026-07280-y"
+    "reason": "自旋存储；期刊论文"
   },
   {
     "id": "10.1088/1674-1056/aece7c",
@@ -318,12 +339,12 @@
       "altermagnetism"
     ],
     "authors": [],
+    "image_checked": "2026-12-16",
+    "arxiv_id": "",
     "relevance": 95,
     "score": 85.4,
     "journal_priority": false,
-    "reason": "altermagnetism；期刊论文",
-    "arxiv_id": "",
-    "image_checked": "2026-12-16"
+    "reason": "altermagnetism；期刊论文"
   },
   {
     "id": "10.3390/nano16241648",
@@ -338,12 +359,12 @@
       "altermagnetism"
     ],
     "authors": [],
+    "image_checked": "2026-12-16",
+    "arxiv_id": "",
     "relevance": 95,
     "score": 85.3,
     "journal_priority": false,
-    "reason": "altermagnetism；期刊论文",
-    "arxiv_id": "",
-    "image_checked": "2026-12-16"
+    "reason": "altermagnetism；期刊论文"
   },
   {
     "id": "10.1088/1674-1056/aecd64",
@@ -1062,13 +1083,13 @@
       "Cong Xiao",
       "X. C. Xie"
     ],
+    "image": "https://arxiv.org/html/2612.24417v1/fig2.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.24417",
     "relevance": 95,
     "score": 76.4,
     "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
-    "image": "https://arxiv.org/html/2612.24417v1/fig2.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.24417"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2612.24015",
@@ -1086,13 +1107,13 @@
       "Enrico Arrigoni",
       "Tommaso Maria Mazzocchi"
     ],
+    "image": "https://arxiv.org/html/2612.24015v1/fig3_bands.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.24015",
     "relevance": 95,
     "score": 76.4,
     "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
-    "image": "https://arxiv.org/html/2612.24015v1/fig3_bands.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.24015"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2612.23730",
@@ -1110,13 +1131,13 @@
       "Tasrief Surungan",
       "Ahmad R. T. Nugraha"
     ],
+    "image": "https://arxiv.org/html/2612.23730v1/fig1_lattice_bands_map.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.23730",
     "relevance": 95,
     "score": 76.4,
     "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
-    "image": "https://arxiv.org/html/2612.23730v1/fig1_lattice_bands_map.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.23730"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2612.24942",
@@ -1139,13 +1160,13 @@
       "Brucek Khailany",
       "Taylor L. Patti"
     ],
+    "image": "https://arxiv.org/html/2612.24942v1/fig1.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.24942",
     "relevance": 95,
     "score": 76.4,
     "journal_priority": false,
-    "reason": "Kagome 反铁磁；预印本补充",
-    "image": "https://arxiv.org/html/2612.24942v1/fig1.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.24942"
+    "reason": "Kagome 反铁磁；预印本补充"
   },
   {
     "id": "10.1021/acs.chemmater.6c01631",
@@ -1353,13 +1374,13 @@
     "authors": [
       "M. Franz"
     ],
+    "image": "https://arxiv.org/html/2612.23445v1/fig_intro.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.23445",
     "relevance": 95,
     "score": 76.3,
     "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
-    "image": "https://arxiv.org/html/2612.23445v1/fig_intro.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.23445"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2612.23394",
@@ -1389,11 +1410,11 @@
       "Martin Veis",
       "Peter Wadley"
     ],
+    "image_checked": "2026-12-16",
     "relevance": 95,
     "score": 76.3,
     "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
-    "image_checked": "2026-12-16"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "10.1103/ddpk-l8jc",
@@ -6684,13 +6705,13 @@
       "Feng Liu",
       "Yee Sin Ang"
     ],
+    "image": "https://arxiv.org/html/2612.23499v1/FIG1.jpg",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.23499",
     "relevance": 80,
     "score": 65.9,
     "journal_priority": false,
-    "reason": "altermagnetism；预印本补充",
-    "image": "https://arxiv.org/html/2612.23499v1/FIG1.jpg",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.23499"
+    "reason": "altermagnetism；预印本补充"
   },
   {
     "id": "2612.24185",
@@ -6711,13 +6732,13 @@
       "Hongjun Xiang",
       "Xingao Gong"
     ],
+    "image": "https://arxiv.org/html/2612.24185v1/fig1.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.24185",
     "relevance": 80,
     "score": 65.9,
     "journal_priority": false,
-    "reason": "自旋存储；预印本补充",
-    "image": "https://arxiv.org/html/2612.24185v1/fig1.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.24185"
+    "reason": "自旋存储；预印本补充"
   },
   {
     "id": "2612.23550",
@@ -6735,13 +6756,13 @@
       "O. Farion",
       "J. M. McGuirk"
     ],
+    "image": "https://arxiv.org/html/2612.23550v1/workflow.png",
+    "image_label": "arXiv 论文插图",
+    "image_source": "https://arxiv.org/html/2612.23550",
     "relevance": 80,
     "score": 65.9,
     "journal_priority": false,
-    "reason": "AI for spintronics；预印本补充",
-    "image": "https://arxiv.org/html/2612.23550v1/workflow.png",
-    "image_label": "arXiv 论文插图",
-    "image_source": "https://arxiv.org/html/2612.23550"
+    "reason": "AI for spintronics；预印本补充"
   },
   {
     "id": "2612.18929",
@@ -10681,6 +10702,38 @@
     "reason": "AI for spintronics；预印本补充"
   },
   {
+    "id": "10.1038/d41586-026-03687-8",
+    "doi": "10.1038/d41586-026-03687-8",
+    "title": "Electron ‘ripples’ used to image altermagnetism",
+    "summary": "",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1038/d41586-026-03687-8",
+    "journal": "Nature",
+    "source": "Nature",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 30.0,
+    "journal_priority": true,
+    "reason": "；重点关注期刊"
+  },
+  {
+    "id": "10.1038/s41586-026-11450-2",
+    "doi": "10.1038/s41586-026-11450-2",
+    "title": "Genome-wide association study of child health and development in Japan",
+    "summary": "",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1038/s41586-026-11450-2",
+    "journal": "Nature",
+    "source": "Nature",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 30.0,
+    "journal_priority": true,
+    "reason": "；重点关注期刊"
+  },
+  {
     "id": "10.1126/science.aeh5125",
     "doi": "10.1126/science.aeh5125",
     "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
@@ -12359,6 +12412,102 @@
     "score": 20.0,
     "journal_priority": true,
     "reason": "；重点关注期刊"
+  },
+  {
+    "id": "10.1103/vzrj-5gc6",
+    "doi": "10.1103/vzrj-5gc6",
+    "title": "Absence of bulk altermagnetism in vanadium oxychalcogenides",
+    "summary": "",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1103/vzrj-5gc6",
+    "journal": "Physical Review B",
+    "source": "Physical Review B",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 19.0,
+    "journal_priority": false,
+    "reason": "；期刊论文"
+  },
+  {
+    "id": "10.1134/s0021364026608791",
+    "doi": "10.1134/s0021364026608791",
+    "title": "Microwave Rectification in a Canted Antiferromagnet/Normal Metal Heterostructure",
+    "summary": "This paper presents a theoretical study of microwave radiation rectification processes in a heterostructure based on a canted antiferromagnet and a normal metal. Using the sigma model, analytical expressions are obtained for the components of the rectified voltage arising from the inverse spin Hall effect in the normal metal layer. Particular attention is paid to the influence of the easy-plane anisotropy orientation and the external radiation polarization angle on the structure’s sensitivity. It is shown that, for an easy-plane tilt of 45° relative to the sample plane and corresponding radiation polarization, the dominant contribution to the rectified signal comes from the mechanism associated with the precession of the Néel vector, while the contribution of the magnetization vector precession is minimal. The obtained results demonstrate that changing the orientation of the magnetic anisotropy of the material, in particular the “easy plane,” during film growth allows not only to predict the dominant channel for converting spin-wave excitations into an electrical signal, but also, under certain conditions, to achieve increased values of the output voltage, which opens up prospects for the creation of tunable detectors in the subterahertz and terahertz ranges.",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1134/s0021364026608791",
+    "journal": "JETP Letters",
+    "source": "JETP Letters",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 19.0,
+    "journal_priority": false,
+    "reason": "；期刊论文"
+  },
+  {
+    "id": "10.1103/2fbw-65dm",
+    "doi": "10.1103/2fbw-65dm",
+    "title": "Magnetic quantum phases of spin-orbit-coupled anisotropic dipolar bosons in square lattices",
+    "summary": "",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1103/2fbw-65dm",
+    "journal": "APS Open Science",
+    "source": "APS Open Science",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 19.0,
+    "journal_priority": false,
+    "reason": "；期刊论文"
+  },
+  {
+    "id": "10.71317/kjard.2.12.2026.1288",
+    "doi": "10.71317/kjard.2.12.2026.1288",
+    "title": "Deep Convolutional Neural Network Architectures for Early Detection of Ischemic Stroke Lesions in Multimodal Magnetic Resonance Imaging",
+    "summary": "Ischemic stroke, which accounts for roughly 70% of all stroke cases globally, requires quick and precise identification of brain lesions to guide timely treatments aimed at restoring blood flow. Multimodal magnetic resonance imaging (MRI) has become the gold standard in diagnosing acute strokes, as it provides better soft-tissue contrast and earlier detection capabilities compared to non-contrast computed tomography. This review explores various deep convolutional neural networks (CNNs) used for segmenting early ischemic stroke lesions across different types of MRI scans, such as diffusion-weighted imaging (DWI), apparent diffusion coefficient (ADC) maps, fluid-attenuated inversion recovery (FLAIR), perfusion-weighted imaging (PWI), and anatomical T1/T2-weighted images. It also looks into the underlying physics of stroke MRI and discusses public benchmarking platforms like the MICCAI ISLES challenges and the ATLAS repository. The development of deep learning models is traced from initial methods like multi-scale patch-based CNNs and volumetric U-Net structures, advancing to more complex frameworks that include residual, dense, attention-enhanced, and hybrid CNN-Transformer and CNN-Mamba models. Performance evaluation on the ISLES 2022 dataset shows that self-configuring nnU-Net ensembles lead with Dice scores around 0.82. Hybrid model architectures also prove advantageous by achieving better alignment of lesion boundaries and accurately detecting smaller lesions. The study further assesses multimodal fusion techniques (early, intermediate, and late fusion), different loss functions, and mechanisms to handle missing data all crucial for applying these models in real-world clinical settings. Remaining challenges are analyzed in depth, such as difficulties in segmenting small or multifocal lesions, issues arising from varying data sources across centers, a lack of model transparency, and poor calibration of uncertainty measurements. While deep CNNs show great potential for automating stroke lesion measurement, their safe integration into clinical practice needs standardized benchmarks, training objectives that consider lesion size, and thorough uncertainty calibration to ensure their effectiveness can be reliably applied in patient care scenarios.",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.71317/kjard.2.12.2026.1288",
+    "journal": "Kashmir Journal of Academic Research and Development",
+    "source": "Kashmir Journal of Academic Research and Development",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 19.0,
+    "journal_priority": false,
+    "reason": "；期刊论文"
+  },
+  {
+    "id": "10.1103/bjhv-3qg9",
+    "doi": "10.1103/bjhv-3qg9",
+    "title": "In-plane isotropic magnon-magnon coupling mediated by dynamic dipolar interactions in layered antiferromagnetic CrCl\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msub>\n                        <mml:mi/>\n                        <mml:mn>3</mml:mn>\n                      </mml:msub>\n                    </mml:math>",
+    "summary": "",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1103/bjhv-3qg9",
+    "journal": "Physical Review B",
+    "source": "Physical Review B",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 19.0,
+    "journal_priority": false,
+    "reason": "；期刊论文"
+  },
+  {
+    "id": "10.1103/ds73-9f9n",
+    "doi": "10.1103/ds73-9f9n",
+    "title": "Nonreciprocal phonon propagation via spatially asymmetric magnon-phonon coupling",
+    "summary": "",
+    "date": "2026-12-16",
+    "url": "https://doi.org/10.1103/ds73-9f9n",
+    "journal": "Physical Review Applied",
+    "source": "Physical Review Applied",
+    "tags": [],
+    "authors": [],
+    "relevance": 0,
+    "score": 19.0,
+    "journal_priority": false,
+    "reason": "；期刊论文"
   },
   {
     "id": "10.30898/1684-1719.2026.11.17",
@@ -14641,22 +14790,6 @@
     "url": "https://doi.org/10.1080/0954898x.2026.2761971",
     "journal": "Network: Computation in Neural Systems",
     "source": "Network: Computation in Neural Systems",
-    "tags": [],
-    "authors": [],
-    "relevance": 0,
-    "score": 15.2,
-    "journal_priority": false,
-    "reason": "；期刊论文"
-  },
-  {
-    "id": "10.1103/vzrj-5gc6",
-    "doi": "10.1103/vzrj-5gc6",
-    "title": "Altermagnetism in vanadium oxychalcogenides: A case for altermagnetism in CsV\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msub>\n                        <mml:mi/>\n                        <mml:mn>2</mml:mn>\n                      </mml:msub>\n                    </mml:math>\n                    Te\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msub>\n                        <mml:mi/>\n                        <mml:mn>2</mml:mn>\n                      </mml:msub>\n                    </mml:math>\n                    O",
-    "summary": "",
-    "date": "2026-11-12",
-    "url": "https://doi.org/10.1103/vzrj-5gc6",
-    "journal": "Physical Review B",
-    "source": "Physical Review B",
     "tags": [],
     "authors": [],
     "relevance": 0,
